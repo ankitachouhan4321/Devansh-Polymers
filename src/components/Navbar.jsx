@@ -12,7 +12,6 @@ const links = [
     { title: "About Us", url: "/about" },
     { title: "Products", url: "/products" },
     { title: "Industries", url: "/industries" },
-    { title: "Blog", url: "/blog" },
     { title: "Contact Us", url: "/contact" },
 ];
 
@@ -78,16 +77,16 @@ export default function Navbar() {
             <div className="dp-topbar">
                 <div className="dp-container dp-top-inner">
                     <div className="dp-contact-info">
-                        <a href="tel:+910000000000">
+                        <a href="tel:+918045813401">
                             <Icon name="phone" />
-                            <span>+91 XXXXX XXXXX</span>
+                            <span> +91 80458 13401</span>
                         </a>
 
                         <span className="dp-top-divider" />
 
                         <span className="dp-address">
                             <Icon name="location" />
-                            <span>Delhi, India</span>
+                            <span> DSIIDC Industrial Area, Bawana, Delhi – 110039, India.</span>
                         </span>
 
                         <span className="dp-top-divider" />
@@ -100,19 +99,20 @@ export default function Navbar() {
 
 
                     <div className="dp-social">
-                        <a href="#" aria-label="Facebook">
+                        <a href="https://www.facebook.com/devanshpolymers/
+" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
                             <FaFacebookF />
                         </a>
 
-                        <a href="#" aria-label="Instagram">
+                        <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank">
                             <FaInstagram />
                         </a>
 
-                        <a href="#" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank">
                             <FaLinkedinIn />
                         </a>
 
-                        <a href="#" aria-label="YouTube">
+                        <a href="https://www.youtube.com/@devanshpolymers" aria-label="YouTube" target="_blank">
                             <FaYoutube />
                         </a>
                     </div>
@@ -126,8 +126,8 @@ export default function Navbar() {
                 <div className="dp-container dp-nav-inner">
 
                     {/* COMPANY LOGO */}
-                    <a href="/" className="dp-logo">
-                        <img src="/img/logo.jpg" alt="Devansh Polymers" className="img-fluid" />
+                    <a href="/" className="dp-logo col-lg-2 col-md-3 col-5" aria-label="Devansh Polymers Home">
+                        <img src="/img/logo.png" alt="Devansh Polymers" className="img-fluid w-75" />
                         
                     </a>
 
@@ -150,16 +150,9 @@ export default function Navbar() {
 
                     {/* ACTIONS */}
                     <div className="dp-actions">
-                        <button
-                            className="dp-search-btn"
-                            aria-label="Search"
-                            aria-expanded={searchOpen}
-                            onClick={() => setSearchOpen(!searchOpen)}
-                        >
-                            <Icon name="search" size={20} />
-                        </button>
+                       
 
-                        <a href="/contact" className="dp-quote-btn">
+                        <a href="/contact" className="main-btn">
                             Get a Quote
                             <Icon name="arrow" size={17} />
                         </a>
@@ -176,23 +169,7 @@ export default function Navbar() {
                     </div>
                 </div>
 
-                {searchOpen && (
-                    <form
-                        className="dp-search-panel dp-container"
-                        action="/search"
-                        method="get"
-                        role="search"
-                    >
-                        <input
-                            name="q"
-                            type="search"
-                            placeholder="Search products..."
-                            aria-label="Search products"
-                            autoFocus
-                        />
-                        <button type="submit">Search</button>
-                    </form>
-                )}
+                
             </div>
         </header>
     );

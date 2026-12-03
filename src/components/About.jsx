@@ -25,151 +25,229 @@ const About = () => {
   }, [active]);
 
   return (
-    <section className="dp-about">
-      <div className="container">
-        <div className="row align-items-center">
+    <>
+      <section className="dp-about">
+        <div className="container">
+          <div className="row align-items-center">
 
-          <span className="sub-heading text-center">
+            <span className="sub-heading text-center">
 
-            About Devansh Polymers
-          </span>
+              About Devansh Polymers
+            </span>
 
-          <h2 className="heading text-center">
-            Shaping the Future of Polymers
-          </h2>
+            <h2 className="heading text-center">
+              Shaping the Future of Polymers
+            </h2>
 
-          <p className="text-center" >
-            Delhi, India – Manufacturer and supplier
-          </p>
-          
-<br/>
-          {/* Left Side */}
-          <div className="col-lg-6">
-            <div className="dp-granule-visual">
+            <p className="text-center" >
+              Delhi, India – Manufacturer and supplier
+            </p>
 
-              <div className="dp-granule-orbit">
+            <br />
+            {/* Left Side */}
+            <div className="col-lg-6">
+              <div className="dp-granule-visual">
 
-                {granules.map((item, index) => (
-                  <button
-                    key={index}
-                    type="button"
-                    aria-label={`Show ${item.name}`}
-                    aria-pressed={active === index}
-                    className={`dp-colour-dot ${active === index ? "active" : ""
-                      }`}
-                    style={{
-                      "--angle": `${(360 / granules.length) * index}deg`,
-                      "--dot-color": item.color,
-                    }}
-                    onClick={() => setActive(index)}
-                  />
-                ))}
+                <div className="dp-granule-orbit">
 
-                {/* Falling Granules */}
-                <div
-                  className="dp-falling-granules"
-                  aria-hidden="true"
-                  style={{
-                    "--granule-color": granules[active].color,
-                  }}
-                >
-                  {Array.from({ length: 16 }, (_, index) => (
-                    <span
+                  {granules.map((item, index) => (
+                    <button
                       key={index}
+                      type="button"
+                      aria-label={`Show ${item.name}`}
+                      aria-pressed={active === index}
+                      className={`dp-colour-dot ${active === index ? "active" : ""
+                        }`}
                       style={{
-                        "--delay": `${index * 0.15}s`,
-                        "--position": `${(index * 17) % 65 - 32}px`,
-                        "--rotation": `${index * 35}deg`,
+                        "--angle": `${(360 / granules.length) * index}deg`,
+                        "--dot-color": item.color,
                       }}
+                      onClick={() => setActive(index)}
                     />
                   ))}
+
+                  {/* Falling Granules */}
+                  <div
+                    className="dp-falling-granules"
+                    aria-hidden="true"
+                    style={{
+                      "--granule-color": granules[active].color,
+                    }}
+                  >
+                    {Array.from({ length: 16 }, (_, index) => (
+                      <span
+                        key={index}
+                        style={{
+                          "--delay": `${index * 0.15}s`,
+                          "--position": `${(index * 17) % 65 - 32}px`,
+                          "--rotation": `${index * 35}deg`,
+                        }}
+                      />
+                    ))}
+                  </div>
+
+                  {/* Product Image */}
+                  <div className="dp-granule-product">
+                    <img
+                      key={active}
+                      src={granules[active].image}
+                      alt={granules[active].name}
+                    />
+                  </div>
+
                 </div>
 
-                {/* Product Image */}
-                <div className="dp-granule-product">
-                  <img
-                    key={active}
-                    src={granules[active].image}
-                    alt={granules[active].name}
-                  />
+                {/* Product Navigation */}
+                <div className="dp-granule-info">
+                  <div>
+                    <span className="dp-now-showing">
+                      EXPLORE OUR MATERIALS
+                    </span>
+
+                    <h4 aria-live="polite">
+                      {granules[active].name}
+                    </h4>
+                  </div>
+
+                  <div className="dp-granule-controls">
+                    <button
+                      type="button"
+                      aria-label="Previous granules"
+                      onClick={() =>
+                        setActive(
+                          (active - 1 + granules.length) %
+                          granules.length
+                        )
+                      }
+                    >
+                      ←
+                    </button>
+
+                    <button
+                      type="button"
+                      aria-label="Next granules"
+                      onClick={() =>
+                        setActive(
+                          (active + 1) % granules.length
+                        )
+                      }
+                    >
+                      →
+                    </button>
+                  </div>
                 </div>
 
               </div>
-
-              {/* Product Navigation */}
-              <div className="dp-granule-info">
-                <div>
-                  <span className="dp-now-showing">
-                    EXPLORE OUR MATERIALS
-                  </span>
-
-                  <h4 aria-live="polite">
-                    {granules[active].name}
-                  </h4>
-                </div>
-
-                <div className="dp-granule-controls">
-                  <button
-                    type="button"
-                    aria-label="Previous granules"
-                    onClick={() =>
-                      setActive(
-                        (active - 1 + granules.length) %
-                        granules.length
-                      )
-                    }
-                  >
-                    ←
-                  </button>
-
-                  <button
-                    type="button"
-                    aria-label="Next granules"
-                    onClick={() =>
-                      setActive(
-                        (active + 1) % granules.length
-                      )
-                    }
-                  >
-                    →
-                  </button>
-                </div>
-              </div>
-
             </div>
+
+            {/* Right Side */}
+            <div className="col-lg-6">
+              <div className="dp-about-content">
+
+                <p>
+                  Established in 2010, <strong> Devansh Polymers </strong> is a trusted
+                  manufacturer and supplier of PP and ABS plastic granules
+                  based in Bawana, Delhi, India. We offer a diverse range
+                  of plastic granules, including PP Dark Blue Plastic
+                  Granules, ABS Green Plastic Granules and ABS Natural
+                  Plastic Granules, to meet various industrial and
+                  manufacturing requirements.
+                </p>
+
+                <p>
+                  Supported by robust manufacturing infrastructure,
+                  skilled professionals and a wide supply network, we
+                  focus on delivering quality products with consistent
+                  performance. Our expertise in polymer materials and
+                  customer-driven business policies enables us to provide
+                  reliable solutions tailored to diverse industry needs.
+                </p>
+
+                <p>
+                  Since our establishment, we have been committed to
+                  quality, responsible material utilization and customer
+                  satisfaction. At Devansh Polymers, we strive to build
+                  long-term business relationships by offering dependable
+                  plastic granules, professional service and reliable
+                  supply solutions that support the growth of our customers.
+                </p>
+
+                <div className="dp-about-buttons">
+
+                  <Link to="/products" className="main-btn">
+                    Read More <i className="fa-solid fa-arrow-right"></i>
+                  </Link>
+
+                  <Link to="/" className="sec-btn">
+                    Explore Products <i className="fa-solid fa-arrow-right"></i>
+                  </Link>
+
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        {/* certified start */}
+
+        {/* Certification Section Start */}
+
+        <div className="container dp-certified-section pt-lg-5 pt-3 mt-lg-5 mt-3">
+
+          <div className="inner-heading text-center">
+            Our Commitment to Quality & Sustainability
           </div>
 
-          {/* Right Side */}
-          <div className="col-lg-6">
-            <div className="dp-about-content">
+          <p className="text-center dp-certified-description">
+            At Devansh Polymers, we are committed to manufacturing
+            and supplying quality PP and ABS plastic granules.
+            With a strong focus on product consistency, responsible
+            material utilization and customer satisfaction, we strive
+            to deliver reliable polymer solutions that meet diverse
+            industrial requirements and support a sustainable future.
+          </p>
 
-             
+          <div className="row d-flex justify-content-center g-4">
 
-              <p>
-                Established in 2010, Devansh Polymers is a trusted manufacturer and supplier of plastic granules based in Delhi, India. We specialize in PP and ABS plastic granules, offering a wide range of colours and materials to meet the diverse requirements of modern industries.
-              </p>
+            {[
+              "/img/cert-1.jpg",
+              "/img/cert-2.jpg",
+              "/img/cert-3.jpg",
+            ].map((image, index) => (
 
-              <p>
-                Backed by advanced infrastructure, a skilled team and a strong supply network, we are committed to delivering consistent quality, reliable products and customer satisfaction. Our customer-focused approach helps us understand specific business requirements and provide suitable polymer solutions.
-              </p>
-              <p>With over a decade of industry experience, we continue to build long-term business relationships through quality, reliability and professional service. At Devansh Polymers, our goal is to support your business growth with dependable plastic granule solutions.</p>
+              <div className="col-lg-3 col-4" key={index}>
 
-              <div className="dp-about-buttons">
-                <Link to="/products" className="main-btn">
-                  Explore Products <span>↗</span>
-                </Link>
+                <div className="dp-certified-card">
 
-                <Link to="/contact" className="sec-btn">
-                  Contact Us
-                </Link>
+                  <div className="dp-certified-image">
+
+                    <img
+                      src={image}
+                      alt={`Devansh Polymers Certificate ${index + 1}`}
+                      className="img-fluid"
+                      loading="lazy"
+                    />
+
+                  </div>
+
+                </div>
+
               </div>
 
-            </div>
+            ))}
+
           </div>
 
         </div>
-      </div>
-    </section>
+
+        {/* Certification Section End */}
+
+        {/* Certified End */}
+
+      </section>
+    </>
   );
 };
 
