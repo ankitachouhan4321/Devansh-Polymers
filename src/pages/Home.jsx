@@ -66,8 +66,8 @@ const products = [
         id: 3,
         title: "PP Granules",
         images: [
-            "/img/prod/3.jpg",
-            "/img/prod/3.1.jpg",
+            "/img/prod/3.png",
+            "/img/prod/3.1.png",
         ],
         description:
             "Natural ABS plastic granules for versatile manufacturing and plastic production.",
@@ -596,7 +596,7 @@ const Home = () => {
                                         <button>
                                             <Link
                                                 to={product.link}
-                                                className="third-btn"
+                                                className="sec-btn"
                                             >
                                                 Enquire Now <span>→</span>
                                             </Link>

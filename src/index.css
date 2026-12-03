@@ -207,13 +207,13 @@ p {
 }
 
 /* sec-btn end */
-/* third-btn start */
-.third-btn {
+/* thirt-btn start */
+.thirt-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: var(--primary);
+  background: var(--secondary);
   color: var(--white);
   text-decoration: none;
   padding: 15px 22px;
@@ -225,12 +225,12 @@ p {
   border-radius: 40px;
 }
 
-.third-btn:hover {
-  background: var(--secondary);
+.thirt-btn:hover {
+  background: var(--primary);
   transform: translateY(-2px);
 }
 @media (max-width:575px) {
-  .third-btn{
+  .thirt-btn{
       padding: 11px 16px;
   font-weight: 600;
   font-size: 11px;
@@ -1259,14 +1259,14 @@ p {
 /* =========================
    COMMON BUTTON OVERRIDE
 ========================= */
-
+/* 
 .dp-product-content .main-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 7px;
   margin-top: auto;
-  /* padding: 8px 20px; */
+  padding: 8px 20px;
   background: var(--primary);
   color: var(--white);
   border: none;
@@ -1287,7 +1287,7 @@ p {
   background: var(--dark);
   color: var(--white);
   transform: none;
-}
+} */
 
 /* =========================
    RESPONSIVE DESIGN
@@ -2213,7 +2213,7 @@ background: var(--light);
 .dp-sustainability-section::after{
   position: absolute;
   right:0;
-  top:0;
+  bottom:0 !important;
   height: 100%;
   width: 50%;
   background-image: url(/img/earth.webp);
@@ -2222,6 +2222,7 @@ background: var(--light);
   content:"";
   background-repeat: no-repeat;
   background-position: right top;
+  opacity: 0.50;
   }
 
 .dp-sustainability-section .container {
