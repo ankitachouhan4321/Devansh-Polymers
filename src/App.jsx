@@ -1,12 +1,25 @@
-import React from 'react'
+import React, { useEffect } from "react";
 import { Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
+
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
 
 const App = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      offset: 80,
+      easing: "ease-in-out",
+      once: true,
+      mirror: false,
+    });
+  }, []);
+  
   return (
     <>
       <Navbar />

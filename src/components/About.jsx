@@ -30,16 +30,16 @@ const About = () => {
         <div className="container">
           <div className="row align-items-center">
 
-            <span className="sub-heading text-center">
+            <span className="sub-heading text-center " data-aos="fade-up" >
 
               About Devansh Polymers
             </span>
 
-            <h2 className="heading text-center">
+            <h2 className="heading text-center" data-aos="fade-up" >
               Shaping the Future of Polymers
             </h2>
 
-            <p className="text-center" >
+            <p className="text-center" data-aos="fade-up" >
               Delhi, India – Manufacturer and supplier
             </p>
 
@@ -144,7 +144,7 @@ const About = () => {
             <div className="col-lg-6">
               <div className="dp-about-content">
 
-                <p>
+                <p data-aos="left" data-aos-delay="100">
                   Established in 2010, <strong> Devansh Polymers </strong> is a trusted
                   manufacturer and supplier of PP and ABS plastic granules
                   based in Bawana, Delhi, India. We offer a diverse range
@@ -154,7 +154,7 @@ const About = () => {
                   manufacturing requirements.
                 </p>
 
-                <p>
+                <p data-aos="fade-left" data-aos-delay="300">
                   Supported by robust manufacturing infrastructure,
                   skilled professionals and a wide supply network, we
                   focus on delivering quality products with consistent
@@ -163,7 +163,7 @@ const About = () => {
                   reliable solutions tailored to diverse industry needs.
                 </p>
 
-                <p>
+                <p data-aos="fade-left" data-aos-delay="500">
                   Since our establishment, we have been committed to
                   quality, responsible material utilization and customer
                   satisfaction. At Devansh Polymers, we strive to build
@@ -196,11 +196,11 @@ const About = () => {
 
         <div className="container dp-certified-section pt-lg-5 pt-3 mt-lg-5 mt-3">
 
-          <div className="inner-heading text-center">
+          <div className="inner-heading text-center" data-aos="fade-up" >
             Our Commitment to Quality & Sustainability
           </div>
 
-          <p className="text-center dp-certified-description">
+          <p className="text-center dp-certified-description" data-aos="fade-up" >
             At Devansh Polymers, we are committed to manufacturing
             and supplying quality PP and ABS plastic granules.
             With a strong focus on product consistency, responsible
@@ -221,7 +221,7 @@ const About = () => {
 
                 <div className="dp-certified-card">
 
-                  <div className="dp-certified-image">
+                  <div className="dp-certified-image" data-aos="fade-up" >
 
                     <img
                       src={image}

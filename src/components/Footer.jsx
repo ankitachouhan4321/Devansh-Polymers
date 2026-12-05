@@ -1,6 +1,8 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
+import FloatingContact from "../components/FloatingContact";
+import BackToTop from '../components/BackToTop';
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
@@ -101,33 +103,6 @@ const Footer = () => {
                                         for diverse industrial requirements.
                                     </p>
 
-                                    <div className="footer-business-info">
-
-                                        <div className="footer-info-item">
-                                            <i className="fa-solid fa-industry"></i>
-
-                                            <div>
-                                                <span>Nature of Business</span>
-                                                <strong>
-                                                    Manufacturer & Supplier
-                                                </strong>
-                                            </div>
-                                        </div>
-
-                                        <div className="footer-info-item">
-                                            <i className="fa-solid fa-calendar-check"></i>
-
-                                            <div>
-                                                <span>Year of Establishment</span>
-                                                <strong>2010</strong>
-                                            </div>
-                                        </div>
-
-                                    </div>
-
-                                    
-
-
                                 </div>
                             </div>
 
@@ -188,6 +163,32 @@ const Footer = () => {
 
                                     <ul className="footer-contact list-unstyled mb-0">
 
+                                       
+                                        <li>
+                                            <div className="footer-contact-icon">
+                                                <i className="fa-solid fa-phone"></i>
+                                            </div>
+
+                                            <div>
+                                                <strong>Phone Number</strong>
+                                                <a href="tel:+918045813401">
+                                                    +91 80458 13401
+                                                </a>
+                                            </div>
+                                        </li>
+
+                                        <li>
+                                            <div className="footer-contact-icon">
+                                                <i className="fa-solid fa-envelope"></i>
+                                            </div>
+
+                                            <div>
+                                                <strong>Email Address</strong>
+                                                <a href="mailto:info@example.com">
+                                                    info@example.com
+                                                </a>
+                                            </div>
+                                        </li>
                                         <li>
                                             <div className="footer-contact-icon">
                                                 <i className="fa-solid fa-location-dot"></i>
@@ -195,33 +196,7 @@ const Footer = () => {
 
                                             <div>
                                                 <strong>Our Location</strong>
-                                                <p>Delhi, India</p>
-                                            </div>
-                                        </li>
-
-                                        <li>
-                                            <div className="footer-contact-icon">
-                                                <i className="fa-solid fa-headset"></i>
-                                            </div>
-
-                                            <div>
-                                                <strong>Product Enquiries</strong>
-                                                <Link to="/contact">
-                                                    Contact Our Team
-                                                </Link>
-                                            </div>
-                                        </li>
-
-                                        <li>
-                                            <div className="footer-contact-icon">
-                                                <i className="fa-solid fa-boxes-stacked"></i>
-                                            </div>
-
-                                            <div>
-                                                <strong>Bulk Requirements</strong>
-                                                <Link to="/contact">
-                                                    Request a Quotation
-                                                </Link>
+                                                <p>F-203, Sector 5, DSIIDC Industrial Area, Bawana, Delhi – 110039, India.</p>
                                             </div>
                                         </li>
 
@@ -235,7 +210,7 @@ const Footer = () => {
                       <div className="footer-social">
 
                         <a
-                          href="YOUR_FACEBOOK_URL"
+                                                href="https://www.facebook.com/devanshpolymers/"
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="Facebook"
@@ -244,7 +219,7 @@ const Footer = () => {
                         </a>
 
                         <a
-                          href="YOUR_INSTAGRAM_URL"
+                                                href="https://www.instagram.com/"
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="Instagram"
@@ -253,7 +228,7 @@ const Footer = () => {
                         </a>
 
                         <a
-                          href="YOUR_LINKEDIN_URL"
+                                                href="https://www.linkedin.com/feed/foryou/"
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="LinkedIn"
@@ -262,7 +237,7 @@ const Footer = () => {
                         </a>
 
                         <a
-                          href="YOUR_YOUTUBE_URL"
+                                                href="https://www.youtube.com/@devanshpolymers"
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="YouTube"
@@ -315,6 +290,10 @@ const Footer = () => {
                 </div>
 
             </footer>
+
+            <FloatingContact/>
+
+            <BackToTop/>
 
         </>
     );
