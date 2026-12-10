@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import Map from '../components/Map';
 
 import About from '../components/About'
 
@@ -1542,6 +1543,10 @@ const Home = () => {
                 </div>
 
             </section>
+
+            {/* map start */}
+<Map/>
+            {/* map end */}
 
 
 
