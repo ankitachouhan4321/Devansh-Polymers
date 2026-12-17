@@ -13,7 +13,7 @@ const granules = [
   { name: "Green Granules", color: "#38a653", image: "/img/about9.png" },
 ];
 
-const About = () => {
+const Aboutcon = () => {
   const [active, setActive] = useState(0);
 
   useEffect(() => {
@@ -142,49 +142,52 @@ const About = () => {
 
             {/* Right Side */}
             <div className="col-lg-6">
+
               <div className="dp-about-content">
 
-                <p data-aos="left" data-aos-delay="100">
-                  Established in 2010, <strong> Devansh Polymers </strong> is a trusted
-                  manufacturer and supplier of PP and ABS plastic granules
-                  based in Bawana, Delhi, India. We offer a diverse range
-                  of plastic granules, including PP Dark Blue Plastic
-                  Granules, ABS Green Plastic Granules and ABS Natural
-                  Plastic Granules, to meet various industrial and
-                  manufacturing requirements.
+                <p data-aos="fade-left" data-aos-delay="100">
+                  Established in 2010, <strong>Devansh Polymers</strong> is a
+                  trusted manufacturer and supplier of <strong>PP, ABS and HIPS
+                    plastic granules</strong> based in Bawana, Delhi, India.
+                  We specialize in manufacturing Black PP Granules, Black CP
+                  Granules and Black ABS Granules, along with a wide range of
+                  black and coloured plastic granules to meet diverse
+                  industrial and manufacturing requirements.
                 </p>
 
                 <p data-aos="fade-left" data-aos-delay="300">
-                  Supported by robust manufacturing infrastructure,
-                  skilled professionals and a wide supply network, we
-                  focus on delivering quality products with consistent
-                  performance. Our expertise in polymer materials and
-                  customer-driven business policies enables us to provide
-                  reliable solutions tailored to diverse industry needs.
+                  Equipped with robust manufacturing infrastructure, skilled
+                  professionals and an extensive supply network, we are
+                  committed to delivering high-quality plastic granules with
+                  consistent quality and reliable performance. Our expertise
+                  in PP, ABS and HIPS granules enables us to cater to the
+                  specific requirements of plastic product manufacturers
+                  across various industries.
                 </p>
 
                 <p data-aos="fade-left" data-aos-delay="500">
-                  Since our establishment, we have been committed to
-                  quality, responsible material utilization and customer
-                  satisfaction. At Devansh Polymers, we strive to build
-                  long-term business relationships by offering dependable
-                  plastic granules, professional service and reliable
-                  supply solutions that support the growth of our customers.
+                  With over 15 years of industry experience, Devansh Polymers
+                  has built a strong reputation for quality, reliability and
+                  customer satisfaction. Our customer-centric policies,
+                  competitive pricing and commitment to manufacturing
+                  excellence make us a trusted business partner for black
+                  and coloured plastic granules across India.
                 </p>
 
                 <div className="dp-about-buttons">
 
-                  <Link to="/products" className="main-btn">
+                  <Link to="/about-us" className="main-btn">
                     Read More <i className="fa-solid fa-arrow-right"></i>
                   </Link>
 
-                  <Link to="/" className="sec-btn">
+                  <Link to="/products" className="sec-btn">
                     Explore Products <i className="fa-solid fa-arrow-right"></i>
                   </Link>
 
                 </div>
 
               </div>
+
             </div>
 
           </div>
@@ -196,17 +199,19 @@ const About = () => {
 
         <div className="container dp-certified-section pt-lg-5 pt-3 mt-lg-5 mt-3">
 
-          <div className="inner-heading text-center" data-aos="fade-up" >
+          <div className="inner-heading text-center" data-aos="fade-up">
             Our Commitment to Quality & Sustainability
           </div>
 
-          <p className="text-center dp-certified-description" data-aos="fade-up" >
-            At Devansh Polymers, we are committed to manufacturing
-            and supplying quality PP and ABS plastic granules.
-            With a strong focus on product consistency, responsible
-            material utilization and customer satisfaction, we strive
-            to deliver reliable polymer solutions that meet diverse
-            industrial requirements and support a sustainable future.
+          <p className="text-center dp-certified-description" data-aos="fade-up">
+            At Devansh Polymers, we are committed to manufacturing and
+            supplying high-quality PP, ABS and HIPS plastic granules in
+            black and a variety of colours. With a strong focus on consistent
+            quality, responsible material utilization and efficient manufacturing
+            practices, we deliver reliable polymer solutions that meet diverse
+            industrial requirements. Our commitment to customer satisfaction
+            and responsible manufacturing drives us towards a more
+            sustainable future.
           </p>
 
           <div className="row d-flex justify-content-center g-4">
@@ -251,4 +256,4 @@ const About = () => {
   );
 };
 
-export default About;
+export default Aboutcon;

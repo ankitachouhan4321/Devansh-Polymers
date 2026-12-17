@@ -95,14 +95,11 @@ const Footer = () => {
                                     </Link>
 
                                     <p className="footer-about-text">
-                                        Established in 2010, Devansh Polymers is a
-                                        manufacturer and supplier of quality PP and
-                                        ABS plastic granules. With robust infrastructural
-                                        facilities, a skilled team and customer-focused
-                                        policies, we deliver reliable polymer solutions
-                                        for diverse industrial requirements.
+                                        Established in 2010, Devansh Polymers is a trusted manufacturer
+                                        and supplier of PP, ABS and HIPS plastic granules in Bawana, Delhi.
+                                        Specializing in Black PP, Black CP, Black ABS and coloured granules,
+                                        we deliver quality polymer solutions for diverse industrial needs.
                                     </p>
-
                                 </div>
                             </div>
 

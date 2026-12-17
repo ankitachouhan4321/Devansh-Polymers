@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import Map from '../components/Map';
 
-import About from '../components/About'
+import Aboutcon from '../components/Aboutcon'
 
 import {
     MapPin,
@@ -147,8 +147,9 @@ const Home = () => {
             {/* strip end */}
 
             {/* about start */}
-            <About />
+            <Aboutcon />
             {/* about end */}
+
 
             {/* Sustainability Section Start */}
             <section className="dp-sustainability-section">
@@ -159,48 +160,51 @@ const Home = () => {
 
                         {/* Left Side Content */}
 
-                            <div className="col-lg-6 col-md-12">
+                        <div className="col-lg-6 col-md-12">
 
-                                <div className="dp-sustainability-content">
+                            <div className="dp-sustainability-content">
 
-                                    <div className="dp-quote-icon">
-                                        <i className="fa-solid fa-quote-left"></i>
-                                    </div>
+                                <div className="dp-quote-icon">
+                                    <i className="fa-solid fa-quote-left"></i>
+                                </div>
 
-                                    <h2 className="heading" data-aos="fade-right">
-                                        Transforming <span>Plastic Waste</span> into a <span>Sustainable Future.</span>
-                                    </h2>
+                                <h2 className="heading" data-aos="fade-right">
+                                    Transforming <span>Plastic Resources</span> into a
+                                    <span> Sustainable Tomorrow.</span>
+                                </h2>
 
                                 <p className="dp-sustainability-description" data-aos="fade-right">
-                                        At Devansh Polymers, we believe that plastic waste
-                                        can become a valuable resource. As a manufacturer
-                                        and supplier of PP and ABS plastic granules, we
-                                        focus on responsible material utilization and
-                                        quality manufacturing. Our approach to plastic
-                                        recycling supports waste reduction, resource
-                                        conservation and the growing demand for
-                                        sustainable industrial materials.
-                                    </p>
+                                    At Devansh Polymers, sustainability is an integral part
+                                    of our manufacturing approach. We specialize in
+                                    manufacturing and supplying PP, ABS and HIPS plastic
+                                    granules, including Black PP Granules, Black CP Granules,
+                                    Black ABS Granules and a diverse range of coloured
+                                    plastic granules. Through responsible material utilization,
+                                    efficient processing and consistent quality standards,
+                                    we aim to reduce plastic waste, conserve valuable
+                                    resources and deliver reliable polymer solutions for
+                                    diverse industrial applications.
+                                </p>
 
                                 <div className="dp-sustainability-tagline" data-aos="fade-right">
-                                        Reduce Waste. Reuse Resources.
-                                        <span> Rebuild the Future.</span>
-                                    </div>
-
-                                    <Link
-                                        to="/about"
-                                        className="dp-sustainability-btn"
-                                    >
-                                        Explore Our Sustainability Approach
-                                        <i className="fa-solid fa-arrow-right"></i>
-                                    </Link>
-
+                                    Responsible Manufacturing. Smarter Recycling.
+                                    <span> A Greener Future.</span>
                                 </div>
+
+                                <Link
+                                    to="/about"
+                                    className="dp-sustainability-btn"
+                                >
+                                    Discover Our Sustainability Commitment
+                                    <i className="fa-solid fa-arrow-right"></i>
+                                </Link>
 
                             </div>
 
+                        </div>
+
                         {/* Middle Recycling Process */}
-                      <div className="col-lg-1 d-none d-lg-block">
+                        <div className="col-lg-1 d-none d-lg-block">
 
                         </div>
 
@@ -623,22 +627,19 @@ const Home = () => {
                     <div className="text-center mb-5">
 
                         <div className="sub-heading" data-aos="fade-up">
-
                             Why Choose Devansh Polymers
-
                         </div>
 
                         <h2 className="heading" data-aos="fade-up">
-                            Quality Materials. Reliable Manufacturing.
+                            Your Trusted Partner for Quality Polymer Solutions
                         </h2>
 
                         <p className="dp-why-intro text-center" data-aos="fade-up">
-                            Since 2010, Devansh Polymers has been a trusted
-                            manufacturer and supplier of Plastic Granules,
-                            ABS Granules, PP Granules and HIPS Granules.
-                            We combine manufacturing expertise, robust
-                            infrastructure and a customer-focused approach
-                            to meet diverse industrial requirements.
+                            Established in 2010, Devansh Polymers is a trusted manufacturer
+                            and supplier of PP, ABS and HIPS plastic granules in Bawana, Delhi.
+                            Specializing in Black PP, Black CP, Black ABS and coloured plastic
+                            granules, we combine manufacturing expertise, consistent quality
+                            and responsible material utilization to meet diverse industrial needs.
                         </p>
 
                     </div>
@@ -651,70 +652,71 @@ const Home = () => {
                             {
                                 icon: "fa-solid fa-calendar-check",
                                 color: "blue",
-                                title: "Established Since 2010",
+                                title: "Experience Since 2010",
                                 description:
-                                    "Years of experience in the plastic granules industry, building dependable and long-term business relationships.",
+                                    "Over a decade of experience in plastic granule manufacturing and supply.",
                             },
                             {
                                 icon: "fa-solid fa-gears",
                                 color: "orange",
                                 title: "Manufacturing Expertise",
                                 description:
-                                    "Strong manufacturing capabilities focused on meeting diverse industrial and polymer processing requirements.",
+                                    "Specialized expertise in processing PP, ABS and HIPS plastic materials.",
                             },
                             {
                                 icon: "fa-solid fa-cubes",
                                 color: "purple",
-                                title: "Wide Product Range",
+                                title: "Diverse Product Portfolio",
                                 description:
-                                    "Offering Plastic Granules, ABS Granules, PP Granules and HIPS Granules for diverse manufacturing applications.",
+                                    "Wide range of Black PP, Black CP, Black ABS, HIPS and coloured granules.",
                             },
                             {
                                 icon: "fa-solid fa-shield-halved",
                                 color: "yellow",
-                                title: "Quality Commitment",
+                                title: "Consistent Product Quality",
                                 description:
-                                    "Focused on delivering consistent and dependable polymer materials to meet customer requirements.",
+                                    "Dependable polymer materials with consistent quality and uniformity.",
                             },
                             {
                                 icon: "fa-solid fa-recycle",
                                 color: "green",
-                                title: "Sustainable Solutions",
+                                title: "Responsible Manufacturing",
                                 description:
-                                    "Promoting recycled plastic materials and responsible resource utilization for a more sustainable future.",
+                                    "Focused on waste reduction, resource conservation and responsible processing.",
                             },
                             {
                                 icon: "fa-solid fa-industry",
                                 color: "blue",
                                 title: "Robust Infrastructure",
                                 description:
-                                    "Well-equipped manufacturing facilities supporting efficient production and smooth business operations.",
+                                    "Well-equipped manufacturing facilities supporting efficient and consistent production.",
                             },
                             {
                                 icon: "fa-solid fa-truck-fast",
                                 color: "orange",
-                                title: "Reliable Supply",
+                                title: "Dependable Bulk Supply",
                                 description:
-                                    "A wide business network focused on fulfilling regular orders, bulk requirements and industrial demands.",
+                                    "Reliable supply of plastic granules for regular and bulk industrial requirements.",
                             },
                             {
                                 icon: "fa-solid fa-users-gear",
                                 color: "purple",
-                                title: "Skilled Professionals",
+                                title: "Experienced Professionals",
                                 description:
-                                    "An experienced and dedicated team working towards quality manufacturing and customer satisfaction.",
+                                    "Skilled professionals committed to quality manufacturing and operational efficiency.",
                             },
                             {
                                 icon: "fa-solid fa-headset",
                                 color: "yellow",
-                                title: "Customer Satisfaction",
+                                title: "Customer-Centric Approach",
                                 description:
-                                    "Customer-driven business policies focused on dependable service, mutual growth and lasting partnerships.",
+                                    "Responsive customer support, tailored polymer solutions and lasting business relationships.",
                             },
                         ].map((item) => (
 
                             <div
-                                className="col-lg-4 col-md-6 col-12" data-aos="fade-up"
+                                className="col-lg-4 col-md-6 col-12"
+                                data-aos="fade-up"
                                 key={item.title}
                             >
 
@@ -762,22 +764,20 @@ const Home = () => {
 
                     <div className="text-center mb-4">
 
-                        <div className="sub-heading" data-aos="fade-up" >
+                        <div className="sub-heading" data-aos="fade-up">
                             Our Strengths
                         </div>
 
-                        <h2 className="heading" data-aos="fade-up" >
-                            Strong Foundations. Reliable Polymer Solutions.
+                        <h2 className="heading" data-aos="fade-up">
+                            Manufacturing Excellence. Dependable Polymer Solutions.
                         </h2>
 
-                        <p className="text-center" data-aos="fade-up" >
-                            At Devansh Polymers, our manufacturing expertise,
-                            robust infrastructure and skilled professionals
-                            enable us to deliver quality Plastic Granules,
-                            ABS Granules, PP Granules and HIPS Granules.
-                            Since 2010, we have been committed to meeting
-                            diverse industrial requirements and building
-                            long-term business relationships.
+                        <p className="text-center" data-aos="fade-up">
+                            Since 2010, Devansh Polymers has combined manufacturing expertise,
+                            robust infrastructure and skilled professionals to deliver quality
+                            PP, ABS and HIPS plastic granules. Our specialization in Black PP,
+                            Black CP, Black ABS and coloured granules enables us to meet
+                            diverse industrial requirements with consistency and reliability.
                         </p>
 
                     </div>
@@ -791,30 +791,31 @@ const Home = () => {
                                 icon: "fa-solid fa-industry",
                                 title: "Robust Infrastructure",
                                 description:
-                                    "Our well-equipped manufacturing facilities support efficient production of Plastic, ABS, PP and HIPS Granules to meet diverse industrial requirements.",
+                                    "Well-equipped manufacturing facilities supporting efficient processing and consistent production of quality plastic granules.",
                             },
                             {
                                 icon: "fa-solid fa-users",
                                 title: "Experienced Team",
                                 description:
-                                    "Our skilled and dedicated professionals work together to maintain product quality, support efficient operations and meet customer expectations.",
+                                    "Skilled professionals with industry expertise focused on manufacturing efficiency, product quality and customer satisfaction.",
                             },
                             {
                                 icon: "fa-solid fa-shield-halved",
                                 title: "Quality Commitment",
                                 description:
-                                    "We focus on delivering consistent and dependable plastic granules that cater to different manufacturing and industrial applications.",
+                                    "Committed to delivering consistent, dependable and quality polymer materials for diverse industrial applications.",
                             },
                             {
                                 icon: "fa-solid fa-handshake",
                                 title: "Customer Commitment",
                                 description:
-                                    "Since 2010, our customer-focused policies, reliable supply and dedicated service have helped us build trustworthy and long-term business relationships.",
+                                    "Building lasting business relationships through reliable supply, responsive service and customer-focused polymer solutions.",
                             },
+
                         ].map((item, index) => (
 
                             <div
-                                className="col-lg-3 col-md-6 col-12" data-aos="fade-up" 
+                                className="col-lg-3 col-md-6 col-12" data-aos="fade-up"
                                 key={item.title}
                             >
 
@@ -873,7 +874,6 @@ const Home = () => {
             <section className="dp-quality-section">
 
                 <div className="container">
-
                     <div className="row align-items-center g-4">
 
                         {/* Left Content */}
@@ -886,15 +886,14 @@ const Home = () => {
                                     <i className="fa-solid fa-circle-check"></i>
                                 </div>
 
-                                <h3>Meeting Your Expectations</h3>
+                                <h3>Quality That Meets Your Expectations</h3>
 
                                 <p>
-                                    At Devansh Polymers, our range of PP and ABS
-                                    plastic granules caters to the diverse material
-                                    requirements of our customers. We focus on
-                                    quality, product consistency and customer
-                                    satisfaction to support reliable industrial
-                                    manufacturing.
+                                    At Devansh Polymers, we offer quality PP, ABS and HIPS
+                                    plastic granules, including Black PP, Black CP, Black ABS
+                                    and coloured granules. Our focus on material consistency
+                                    and dependable quality supports diverse industrial
+                                    manufacturing requirements.
                                 </p>
 
                             </div>
@@ -971,14 +970,14 @@ const Home = () => {
                                     <i className="fa-solid fa-truck-fast"></i>
                                 </div>
 
-                                <h3>Reliable & Timely Supply</h3>
+                                <h3>Dependable Supply. Lasting Partnerships.</h3>
 
                                 <p>
-                                    Backed by robust infrastructural facilities,
-                                    experienced professionals and a wide business
-                                    network, Devansh Polymers focuses on meeting
-                                    diverse customer requirements and supporting
-                                    bulk material orders with dependable service.
+                                    Backed by robust manufacturing infrastructure and
+                                    experienced professionals, Devansh Polymers focuses
+                                    on fulfilling regular and bulk plastic granule
+                                    requirements through efficient production, dependable
+                                    supply and responsive customer service.
                                 </p>
 
                             </div>
@@ -1102,8 +1101,8 @@ const Home = () => {
                                     <div className="dp-recycle-icon">
 
                                         <img src={item.icon}
-                                        className='img-fluid'
-                                           
+                                            className='img-fluid'
+
                                         />
 
                                     </div>
@@ -1314,7 +1313,7 @@ const Home = () => {
 
                 {/* Bottom Sustainability Strip */}
 
-            
+
 
             </section>
 
@@ -1334,40 +1333,34 @@ const Home = () => {
 
                             <div className="dp-sf-content">
 
-                                <div className="sub-heading" data-aos="fade-up" >
+                                <div className="sub-heading" data-aos="fade-up">
                                     Our Sustainable Approach
                                 </div>
 
-                                <h2 className="heading" Our Sustainable Approach
->
+                                <h2 className="heading" data-aos="fade-up">
                                     Better Materials for a Sustainable Tomorrow
                                 </h2>
 
-                                <p data-aos="fade-right" >
-                                    At Devansh Polymers, we believe responsible
-                                    manufacturing and efficient material utilization
-                                    can contribute to a more sustainable future.
-                                    As a manufacturer and supplier of Plastic
-                                    Granules, ABS Granules, PP Granules and HIPS
-                                    Granules, we focus on meeting industrial
-                                    requirements while encouraging responsible
-                                    use of plastic materials.
+                                <p data-aos="fade-right">
+                                    At Devansh Polymers, we focus on responsible manufacturing
+                                    and efficient material utilization. Our product range
+                                    includes PP, ABS and HIPS plastic granules, specializing
+                                    in Black PP, Black CP, Black ABS and coloured granules
+                                    for diverse industrial applications.
                                 </p>
 
                                 <p data-aos="fade-left">
-                                    Plastic recycling plays an important role
-                                    in reducing waste, conserving resources
-                                    and supporting a circular economy.
-                                    Our approach focuses on dependable polymer
-                                    materials and responsible manufacturing
-                                    practices.
+                                    Through responsible plastic processing and material reuse,
+                                    we aim to reduce waste, conserve valuable resources and
+                                    support a circular economy while maintaining consistent
+                                    product quality and manufacturing efficiency.
                                 </p>
 
                                 {/* EPR Information */}
 
                                 <div className="dp-sf-epr-card">
 
-                                    <div className="dp-sf-epr-image" zoom-in>
+                                    <div className="dp-sf-epr-image" data-aos="zoom-in">
 
                                         <img
                                             src="/img/sus.png"
@@ -1385,46 +1378,21 @@ const Home = () => {
                                         </h3>
 
                                         <p>
-                                            Extended Producer Responsibility
-                                            encourages producers to take
-                                            responsibility for the management
-                                            of applicable products and packaging
-                                            at the end of their life, supporting
-                                            better waste management and resource
-                                            utilization.
+                                            EPR promotes responsible plastic waste management,
+                                            recycling and resource conservation by assigning
+                                            producers responsibility for applicable products
+                                            and packaging throughout their lifecycle.
                                         </p>
 
                                     </div>
 
                                 </div>
 
-                                {/* Sustainability Highlights */}
 
-                                <ul className="dp-sf-benefits">
-
-                                    {[
-                                        
-                                    ].map((item) => (
-
-                                        <li key={item}>
-
-                                            <i
-                                                className="fa-solid fa-circle-check"
-                                                aria-hidden="true"
-                                            ></i>
-
-                                            <span>{item}</span>
-
-                                        </li>
-
-                                    ))}
-
-                                </ul>
 
                             </div>
 
                         </div>
-
 
                         {/* RIGHT SIDE - FAQ */}
 
@@ -1441,9 +1409,9 @@ const Home = () => {
                                 </h2>
 
                                 <p className="dp-sf-faq-intro" data-aos="fade-up">
-                                    Find answers to common questions about
-                                    Devansh Polymers, our plastic granules,
-                                    manufacturing capabilities and sustainability.
+                                    Find answers to common questions about our polymer
+                                    products, manufacturing capabilities, bulk supply
+                                    and sustainable approach.
                                 </p>
 
                                 <div className="dp-sf-accordion">
@@ -1454,49 +1422,56 @@ const Home = () => {
                                                 "What products does Devansh Polymers manufacture?",
 
                                             answer:
-                                                "Devansh Polymers manufactures and supplies Plastic Granules, ABS Granules, PP Granules and HIPS Granules to meet diverse industrial and manufacturing requirements.",
+                                                "We manufacture and supply PP, ABS and HIPS plastic granules, specializing in Black PP Granules, Black CP Granules, Black ABS Granules and coloured plastic granules.",
+                                        },
+                                        {
+                                            question:
+                                                "Do you offer black and coloured plastic granules?",
+
+                                            answer:
+                                                "Yes, we offer a diverse range of black and coloured plastic granules to meet different industrial and manufacturing requirements.",
                                         },
                                         {
                                             question:
                                                 "What is Extended Producer Responsibility (EPR)?",
 
                                             answer:
-                                                "Extended Producer Responsibility is an environmental policy approach that assigns producers responsibility for managing applicable products or packaging at the end of their life, supporting responsible waste management and recycling.",
+                                                "EPR is an environmental policy approach that assigns producers responsibility for managing applicable products and packaging at the end of their life, promoting recycling and responsible waste management.",
                                         },
                                         {
                                             question:
                                                 "How does plastic recycling support sustainability?",
 
                                             answer:
-                                                "Plastic recycling helps reduce waste, conserve valuable resources and encourage the reuse of materials in manufacturing. It plays an important role in supporting a circular economy.",
+                                                "Plastic recycling reduces waste, conserves resources and encourages material reuse, contributing to responsible manufacturing and a circular economy.",
                                         },
                                         {
                                             question:
                                                 "Do you supply plastic granules in bulk?",
 
                                             answer:
-                                                "Devansh Polymers caters to industrial buyers and bulk requirements. Customers can contact our team to discuss their required material, grade, colour, quantity and availability.",
+                                                "Yes, we cater to regular and bulk industrial requirements based on the required material, grade, colour, quantity and availability.",
                                         },
                                         {
                                             question:
-                                                "Which industries use plastic granules?",
+                                                "Which industries use your plastic granules?",
 
                                             answer:
-                                                "Depending on the material and grade, plastic granules can be used in automotive components, household products, electrical accessories, packaging, consumer goods and various industrial manufacturing applications.",
+                                                "Depending on the material grade, our plastic granules are suitable for automotive components, electrical accessories, household products, packaging and various industrial applications.",
                                         },
                                         {
                                             question:
                                                 "Where is Devansh Polymers located?",
 
                                             answer:
-                                                "Devansh Polymers is located at F-203, Sector 5, DSIIDC Industrial Area, Bawana, Delhi – 110039, India. The company has been operating since 2010.",
+                                                "Established in 2010, Devansh Polymers is located at F-203, Sector 5, DSIIDC Industrial Area, Bawana, Delhi – 110039, India.",
                                         },
                                         {
                                             question:
                                                 "How can I request a product quotation?",
 
                                             answer:
-                                                "You can contact our team with your required plastic material, grade, colour and quantity. We will assist you with product information, availability and quotation requirements.",
+                                                "Contact our team with your required material, grade, colour and quantity to receive product information, availability and pricing details.",
                                         },
                                     ].map((item, index) => (
 
@@ -1545,7 +1520,7 @@ const Home = () => {
             </section>
 
             {/* map start */}
-<Map/>
+            <Map />
             {/* map end */}
 
 

@@ -1,10 +1,12 @@
 import React from 'react'
+import Aboutcon from '../components/Aboutcon';
 
 const About = () => {
   return (
-    <div>
-      about
-    </div>
+    <>
+
+      <Aboutcon />
+    </>
   )
 }
 
