@@ -1,22 +1,22 @@
 import { React, useState } from 'react'
-
+import Map from '../components/Map';
 
 
 const CONTACT_EMAIL =
   import.meta.env.VITE_CONTACT_EMAIL ||
-  "sunpackindustries@gmail.com";
+  "info.viraladsmedia@gmail.com";
 
 const CONTACT_PHONE =
   import.meta.env.VITE_CONTACT_PHONE ||
-  "+91-9311662622";
+  "+91 80458 13401";
 
 const CONTACT_PHONE2 =
   import.meta.env.VITE_CONTACT_PHONE2 ||
-  "+91-9911200063";
+  "+91 80458 13401";
 
 const CONTACT_ADDRESS =
   import.meta.env.VITE_CONTACT_ADDRESS ||
-  "94, Matiala Indl. Area, near Aggarwal Dhaba, New Delhi, Delhi 110059";
+  "F-203, Sector 5, DSIIDC Industrial Area, Bawana, Delhi – 110039, India.";
 
 const initialForm = {
   name: "",
@@ -143,20 +143,15 @@ const Contact = () => {
             <div className="col-lg-4">
 
               <div className="sp-contact-info">
-                
-                  <div className="sub-heading">
-                    Get In Touch
-                  </div>
 
                 <h2 className="inner-heading">
-                    Contact Information
-                  </h2>
-
+                  Contact Information
+                </h2>
 
                 <p className="sp-contact-description">
-                  Connect with Sunpack Industries for quality
-                  packaging solutions, bulk orders and
-                  product enquiries.
+                  Connect with Devansh Polymers for quality
+                  plastic granules, bulk orders and product
+                  enquiries.
                 </p>
 
                 {/* Phone */}
@@ -164,10 +159,12 @@ const Contact = () => {
                 <div className="sp-contact-detail">
 
                   <div className="sp-contact-icon">
+
                     <i
                       className="fa-solid fa-phone"
                       aria-hidden="true"
                     ></i>
+
                   </div>
 
                   <div>
@@ -181,7 +178,7 @@ const Contact = () => {
                         </a>
                       )}
 
-                      <br />
+                      {CONTACT_PHONE && CONTACT_PHONE2 && <br />}
 
                       {CONTACT_PHONE2 && (
                         <a href={`tel:${CONTACT_PHONE2}`}>
@@ -199,10 +196,12 @@ const Contact = () => {
                 <div className="sp-contact-detail">
 
                   <div className="sp-contact-icon">
+
                     <i
                       className="fa-solid fa-envelope"
                       aria-hidden="true"
                     ></i>
+
                   </div>
 
                   <div>
@@ -226,10 +225,12 @@ const Contact = () => {
                 <div className="sp-contact-detail">
 
                   <div className="sp-contact-icon">
+
                     <i
                       className="fa-solid fa-location-dot"
                       aria-hidden="true"
                     ></i>
+
                   </div>
 
                   <div>
@@ -247,18 +248,18 @@ const Contact = () => {
                 <div className="sp-contact-info-bottom">
 
                   <a
-                    href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
-                      `Sunpack Industries, ${CONTACT_ADDRESS}`
-                    )}`}
+                    href="https://maps.app.goo.gl/KiRsbECdTQLrXc3BA"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
+
                     <i
                       className="fa-solid fa-location-arrow"
                       aria-hidden="true"
                     ></i>
 
                     Get Directions
+
                   </a>
 
                 </div>
@@ -286,10 +287,10 @@ const Contact = () => {
                 </div>
 
                 <p className="sp-contact-description">
-                  Looking for reliable packaging solutions?
-                  Share your requirements with us and our team
-                  will assist you with suitable products
-                  and quotations.
+                  Looking for quality PP, ABS or HIPS plastic
+                  granules? Share your material requirements with
+                  us, and our team will assist you with suitable
+                  polymer solutions and quotations.
                 </p>
 
                 <form onSubmit={handleSubmit}>
@@ -385,15 +386,15 @@ const Contact = () => {
 
                     </div>
 
-                    {/* Message */}
+                    {/* Product Requirements */}
 
                     <div className="col-12">
 
                       <textarea
                         name="message"
                         className="sp-contact-textarea"
-                        placeholder="Tell us about your packaging requirements *"
-                        aria-label="Your Packaging Requirements"
+                        placeholder="Tell us about your required plastic granules, grade, colour and quantity *"
+                        aria-label="Your Plastic Granule Requirements"
                         value={formData.message}
                         onChange={handleChange}
                         rows={6}
@@ -467,7 +468,7 @@ const Contact = () => {
         </div>
 
       </section>
-
+<Map/>
 
     </>
   )

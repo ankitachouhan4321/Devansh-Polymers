@@ -5944,7 +5944,7 @@ background: var(--light);
 /* Contact Text */
 
 .sp-contact-detail h5 {
-  color: var(--secondary, #172343);
+  color: var(--dp-secondary);
   font-size: 16px;
   font-weight: 700;
   margin-bottom: 8px;
