@@ -16,40 +16,40 @@ const Footer = () => {
 
     const productLinks = [
         {
-            name: " Black PP Granules",
-            path: "/",
-        },
-        {
-            name: "White PP Granules",
-            path: "/",
-        },
-        {
-            name: "Natural PP Granules",
-            path: "/",
-        },
-        {
-            name: "Coloured PP Granules",
-            path: "/",
-        },
-        {
-            name: "Black HIPS Granules",
-            path: "/",
-        },
-        {
-            name: "White HIPS Granules",
-            path: "/",
-        },
-        {
             name: "Black ABS Granules",
-            path: "/",
+            path: "/black-abs-Granules",
         },
-         {
-             name: "Milky White ABS Granules",
-            path: "/",
+        {
+            name: "Milky White ABS Granules",
+            path: "/milky-white-abs-granules",
         },
         {
             name: "Coloured ABS Granules",
-            path: "/",
+            path: "/coloured-abs-granules",
+        },
+        {
+            name: "Black PP Granules",
+            path: "/black-pp-granules",
+        },
+        {
+            name: "White PP Granules",
+            path: "/white-pp-granules",
+        },
+        {
+            name: "Natural PP Granules",
+            path: "/natural-pp-granules",
+        },
+        {
+            name: "Coloured PP Granules",
+            path: "/coloured-pp-granules",
+        },
+         {
+             name: "Black HIPS Granules",
+             path: "/black-hips-granules",
+        },
+        {
+            name: "White HIPS Granules",
+            path: "/white-hips-granules",
         },
     ];
 

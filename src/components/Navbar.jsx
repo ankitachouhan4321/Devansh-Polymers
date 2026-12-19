@@ -19,13 +19,13 @@ const links = [
 const products = [
     { title: "Black ABS Granules", url: "/black-abs-granules" },
     { title: "Milky White ABS Granules", url: "/milky-white-abs-granules" },
-    { title: "Coloured ABS Granules", url: "/" },
-    { title: "Black PP Granules", url: "/black-abs-granules" },
-    { title: "White PP Granules", url: "/" },
-    { title: "Natural PP Granules", url: "/" },
-    { title: "Coloured PP Granules", url: "/" },
-    { title: "Black HIPS Granules", url: "/" },
-    { title: "White HIPS Granules", url: "/" },
+    { title: "Coloured ABS Granules", url: "/coloured-abs-granules" },
+    { title: "Black PP Granules", url: "/black-pp-granules" },
+    { title: "White PP Granules", url: "/white-pp-granules" },
+    { title: "Natural PP Granules", url: "/natural-pp-granules" },
+    { title: "Coloured PP Granules", url: "/coloured-pp-granules" },
+    { title: "Black HIPS Granules", url: "/black-hips-granules" },
+    { title: "White HIPS Granules", url: "/white-hips-granules" },
  
 
 ];
