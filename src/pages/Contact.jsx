@@ -1,10 +1,11 @@
 import { React, useState } from 'react'
 import Map from '../components/Map';
+import Breadcrumb from '../components/Breadcrumb';
 
 
 const CONTACT_EMAIL =
   import.meta.env.VITE_CONTACT_EMAIL ||
-  "info.viraladsmedia@gmail.com";
+  "Info@example.com";
 
 const CONTACT_PHONE =
   import.meta.env.VITE_CONTACT_PHONE ||
@@ -129,7 +130,7 @@ const Contact = () => {
   return (
     <>
     
-
+      <Breadcrumb title="Contact Us"/>
 
       {/* Contact Section */}
       <section className="sp-contact-section">

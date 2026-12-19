@@ -769,7 +769,7 @@ const Home = () => {
                         </div>
 
                         <h2 className="heading" data-aos="fade-up">
-                            Manufacturing Excellence. Dependable Polymer Solutions.
+                            Quality Plastic Granules for Every Industrial Need.
                         </h2>
 
                         <p className="text-center" data-aos="fade-up">

@@ -214,7 +214,7 @@ const Aboutcon = () => {
             sustainable future.
           </p>
 
-          <div className="row d-flex justify-content-center g-4">
+          <div className="row d-flex justify-content-center g-2">
 
             {[
               "/img/cert-1.jpg",

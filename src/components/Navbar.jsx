@@ -7,12 +7,27 @@ import {
     FaYoutube
 } from "react-icons/fa";
 
+
 const links = [
     { title: "Home", url: "/" },
     { title: "About Us", url: "/about" },
-    { title: "Products", url: "/products" },
+    { title: "Products", dropdown: true },
     { title: "Industries", url: "/industries" },
     { title: "Contact Us", url: "/contact" },
+];
+
+const products = [
+
+    { title: "Black PP Granules", url: "/" },
+    { title: "White PP Granules", url: "/" },
+    { title: "Natural PP Granules", url: "/" },
+    { title: "Coloured PP Granules", url: "/" },
+    { title: "Black HIPS Granules", url: "/" },
+    { title: "White HIPS Granules", url: "/" },
+    { title: "Black ABS Granules", url: "/" },
+    { title: "Milky White ABS Granules", url: "/" },
+    { title: "Coloured ABS Granules", url: "/" },
+
 ];
 
 const Icon = ({ name, size = 17 }) => {
@@ -69,6 +84,13 @@ const Icon = ({ name, size = 17 }) => {
 export default function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
     const [searchOpen, setSearchOpen] = useState(false);
+
+    const [dropdownOpen, setDropdownOpen] = useState(false);
+
+    const closeMenu = () => {
+        setMenuOpen(false);
+        setDropdownOpen(false);
+    };
 
     return (
         <header className="dp-header">
@@ -132,22 +154,90 @@ export default function Navbar() {
                     </a>
 
                     {/* NAV LINKS */}
+                    {/* NAV LINKS */}
                     <nav
                         id="dp-main-menu"
                         className={`dp-nav-links ${menuOpen ? "active" : ""}`}
                         aria-label="Main navigation"
                     >
-                        {links.map((link) => (
-                            <a
-                                key={link.title}
-                                href={link.url}
-                                onClick={() => setMenuOpen(false)}
-                            >
-                                {link.title}
-                            </a>
-                        ))}
-                    </nav>
+                        {links.map((link) =>
+                            link.dropdown ? (
+                                <div
+                                    className={`product-dropdown ${dropdownOpen ? "open" : ""}`}
+                                    key={link.title}
+                                    onMouseEnter={() => {
+                                        if (window.matchMedia("(min-width: 992px) and (hover: hover)").matches) {
+                                            setDropdownOpen(true);
+                                        }
+                                    }}
+                                    onMouseLeave={() => {
+                                        if (window.matchMedia("(min-width: 992px) and (hover: hover)").matches) {
+                                            setDropdownOpen(false);
+                                        }
+                                    }}
+                                    onBlur={(e) => {
+                                        if (!e.currentTarget.contains(e.relatedTarget)) {
+                                            setDropdownOpen(false);
+                                        }
+                                    }}
+                                    onKeyDown={(e) => {
+                                        if (e.key === "Escape") {
+                                            setDropdownOpen(false);
+                                            e.currentTarget.querySelector("button")?.focus();
+                                        }
+                                    }}
+                                >
+                                    <button
+                                        type="button"
+                                        className="dropdown-toggle-btn"
+                                        onClick={() => setDropdownOpen((prev) => !prev)}
+                                        aria-expanded={dropdownOpen}
+                                        aria-controls="product-dropdown-menu"
+                                    >
+                                        {link.title}
 
+                                        <svg
+                                            width="14"
+                                            height="14"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            strokeWidth="2"
+                                            strokeLinecap="round"
+                                            strokeLinejoin="round"
+                                            aria-hidden="true"
+                                        >
+                                            <path d="m6 9 6 6 6-6" />
+                                        </svg>
+                                    </button>
+
+                                    <ul
+                                        className="product-dropdown-menu"
+                                        id="product-dropdown-menu"
+                                    >
+                                        {products.map((product) => (
+                                            <li key={product.title}>
+                                                <a
+                                                    href={product.url}
+                                                    onClick={closeMenu}
+                                                >
+                                                    {product.title}
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            ) : (
+                                <a
+                                    key={link.title}
+                                    href={link.url}
+                                    onClick={closeMenu}
+                                >
+                                    {link.title}
+                                </a>
+                            )
+                        )}
+                    </nav>
                     {/* ACTIONS */}
                     <div className="dp-actions">
                        
@@ -172,5 +262,6 @@ export default function Navbar() {
                 
             </div>
         </header>
+        
     );
 }
