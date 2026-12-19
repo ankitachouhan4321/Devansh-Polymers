@@ -1,5 +1,5 @@
 export const products = [
-    // Black ABS Granules start
+  // Black ABS Granules start
   {
     id: 1,
     category: "black-abs-granules",
@@ -143,4 +143,31 @@ export const products = [
     whatsapp: "+918045813401",
     phone: "+918045813401",
   },
+
+  // Milky White ABS Granules start
+  {
+    id: 7,
+    category: "milky-white-abs-granules",
+    categoryLabel: "Milky White ABS Granules",
+    name: "White ABS Super Granules – SUPER",
+
+    images: ["/img/Milky-White-ABS/1.png"],
+
+    description:
+      "White ABS Super Granules – SUPER from Devansh Polymers are milky white ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
+
+    specifications: [
+      ["Material", "ABS"],
+      ["Grade", "SUPER"],
+      ["Color", "Milky White"],
+      ["Form", "Granules"],
+      ["Shape", "Cylindrical"],
+      ["Application", "Plastic Moulding"],
+    ],
+
+    whatsapp: "+918045813401",
+    phone: "+918045813401",
+  },
+
+  
 ];

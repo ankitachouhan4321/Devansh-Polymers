@@ -1,7 +1,6 @@
 
 import React from "react";
 import CategoryPage from "./CategoryPage";
-import Breadcrumb from '../components/Breadcrumb';
 
 const BlackABSGranules = () => {
     return (
