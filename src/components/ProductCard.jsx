@@ -106,7 +106,7 @@ export default function ProductCard({ product }) {
                                 {whatsappNumber && (
                                     <a
                                         href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-                                            `Hello Sunpack Industries, I am interested in your ${product.name}. Please share the pricing, specifications, and other details.`
+                                            `Hello Devansh Polymers, I am interested in your ${product.name}. Please share the pricing, material specifications, availability, and minimum order quantity (MOQ).`
                                         )}`}
                                         className="four-btn w-100"
                                         target="_blank"

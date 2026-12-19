@@ -51,7 +51,7 @@ const products = [
         description:
             "Quality PP granules for diverse plastic manufacturing and industrial applications.",
         link: "/products/pp-dark-blue-plastic-granules",
-        linkEn: "https://wa.me/918045813401?",
+        linkEn: "https://wa.me/917065778117?",
     },
     {
         id: 2,
@@ -62,7 +62,7 @@ const products = [
         ],
         description:
             "Green ABS plastic granules suitable for various industrial manufacturing needs.",
-        linkEn: "https://wa.me/918045813401?",
+        linkEn: "https://wa.me/917065778117?",
     },
     {
         id: 3,
@@ -73,7 +73,7 @@ const products = [
         ],
         description:
             "Natural ABS plastic granules for versatile manufacturing and plastic production.",
-        linkEn: "https://wa.me/918045813401?",
+        linkEn: "https://wa.me/917065778117?",
     },
 ];
 

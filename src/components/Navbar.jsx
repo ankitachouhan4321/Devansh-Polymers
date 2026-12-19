@@ -26,7 +26,7 @@ const products = [
     { title: "Coloured PP Granules", url: "/coloured-pp-granules" },
     { title: "Black HIPS Granules", url: "/black-hips-granules" },
     { title: "White HIPS Granules", url: "/white-hips-granules" },
- 
+
 
 ];
 
@@ -99,9 +99,9 @@ export default function Navbar() {
             <div className="dp-topbar">
                 <div className="dp-container dp-top-inner">
                     <div className="dp-contact-info">
-                        <a href="tel:+918045813401">
+                        <a href="tel:+917065778117">
                             <Icon name="phone" />
-                            <span> +91 80458 13401</span>
+                            <span> +91 70657 78117</span>
                         </a>
 
                         <span className="dp-top-divider" />
@@ -113,9 +113,9 @@ export default function Navbar() {
 
                         <span className="dp-top-divider" />
 
-                        <a href="mailto:info@example.com">
+                        <a href="mailto:devanshpolymers@gmail.com">
                             <Icon name="mail" />
-                            <span>info@example.com</span>
+                            <span>devanshpolymers@gmail.com</span>
                         </a>
                     </div>
 
@@ -139,7 +139,7 @@ export default function Navbar() {
                         </a>
                     </div>
 
-                   
+
                 </div>
             </div>
 
@@ -150,7 +150,7 @@ export default function Navbar() {
                     {/* COMPANY LOGO */}
                     <a href="/" className="dp-logo col-lg-2 col-md-3 col-5" aria-label="Devansh Polymers Home">
                         <img src="/img/logo.png" alt="Devansh Polymers" className="img-fluid w-75" />
-                        
+
                     </a>
 
                     {/* NAV LINKS */}
@@ -240,7 +240,7 @@ export default function Navbar() {
                     </nav>
                     {/* ACTIONS */}
                     <div className="dp-actions">
-                       
+
 
                         <a href="/contact" className="main-btn">
                             Get a Quote
@@ -259,9 +259,9 @@ export default function Navbar() {
                     </div>
                 </div>
 
-                
+
             </div>
         </header>
-        
+
     );
 }

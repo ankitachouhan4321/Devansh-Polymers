@@ -5,15 +5,15 @@ import Breadcrumb from '../components/Breadcrumb';
 
 const CONTACT_EMAIL =
   import.meta.env.VITE_CONTACT_EMAIL ||
-  "Info@example.com";
+  "devanshpolymers@gmail.com";
 
 const CONTACT_PHONE =
   import.meta.env.VITE_CONTACT_PHONE ||
-  "+91 80458 13401";
+  "+91 70657 78117";
 
 const CONTACT_PHONE2 =
   import.meta.env.VITE_CONTACT_PHONE2 ||
-  "+91 80458 13401";
+  "+91 70657 78117";
 
 const CONTACT_ADDRESS =
   import.meta.env.VITE_CONTACT_ADDRESS ||
@@ -129,8 +129,8 @@ const Contact = () => {
 
   return (
     <>
-    
-      <Breadcrumb title="Contact Us"/>
+
+      <Breadcrumb title="Contact Us" />
 
       {/* Contact Section */}
       <section className="sp-contact-section">
@@ -469,7 +469,7 @@ const Contact = () => {
         </div>
 
       </section>
-<Map/>
+      <Map />
 
     </>
   )

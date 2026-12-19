@@ -9,7 +9,7 @@ const Footer = () => {
 
     const quickLinks = [
         { name: "Home", path: "/" },
-        { name: "About Us", path: "/about" }, 
+        { name: "About Us", path: "/about" },
         { name: "Our Products", path: "/" },
         { name: "Contact Us", path: "/contact" },
     ];
@@ -43,9 +43,9 @@ const Footer = () => {
             name: "Coloured PP Granules",
             path: "/coloured-pp-granules",
         },
-         {
-             name: "Black HIPS Granules",
-             path: "/black-hips-granules",
+        {
+            name: "Black HIPS Granules",
+            path: "/black-hips-granules",
         },
         {
             name: "White HIPS Granules",
@@ -184,7 +184,7 @@ const Footer = () => {
 
                                     <ul className="footer-contact list-unstyled mb-0">
 
-                                       
+
                                         <li>
                                             <div className="footer-contact-icon">
                                                 <i className="fa-solid fa-phone"></i>
@@ -192,8 +192,8 @@ const Footer = () => {
 
                                             <div>
                                                 <strong>Phone Number</strong>
-                                                <a href="tel:+918045813401">
-                                                    +91 80458 13401
+                                                <a href="tel:+917065778117">
+                                                    +91 70657 78117
                                                 </a>
                                             </div>
                                         </li>
@@ -205,8 +205,8 @@ const Footer = () => {
 
                                             <div>
                                                 <strong>Email Address</strong>
-                                                <a href="mailto:info@example.com">
-                                                    info@example.com
+                                                <a href="mailto:devanshpolymers@gmail.com">
+                                                    devanshpolymers@gmail.com
                                                 </a>
                                             </div>
                                         </li>
@@ -222,55 +222,55 @@ const Footer = () => {
                                         </li>
 
                                     </ul>
-                    {/* Social Media Icons */}
+                                    {/* Social Media Icons */}
 
-                    <div className="footer-social-wrapper">
+                                    <div className="footer-social-wrapper">
 
-                      <h5 className="footer-social-title">Follow Us</h5>
+                                        <h5 className="footer-social-title">Follow Us</h5>
 
-                      <div className="footer-social">
+                                        <div className="footer-social">
 
-                        <a
+                                            <a
                                                 href="https://www.facebook.com/devanshpolymers/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label="Facebook"
-                        >
-                          <i className="fa-brands fa-facebook-f"></i>
-                        </a>
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="Facebook"
+                                            >
+                                                <i className="fa-brands fa-facebook-f"></i>
+                                            </a>
 
-                        <a
+                                            <a
                                                 href="https://www.instagram.com/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label="Instagram"
-                        >
-                          <i className="fa-brands fa-instagram"></i>
-                        </a>
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="Instagram"
+                                            >
+                                                <i className="fa-brands fa-instagram"></i>
+                                            </a>
 
-                        <a
+                                            <a
                                                 href="https://www.linkedin.com/feed/foryou/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label="LinkedIn"
-                        >
-                          <i className="fa-brands fa-linkedin-in"></i>
-                        </a>
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="LinkedIn"
+                                            >
+                                                <i className="fa-brands fa-linkedin-in"></i>
+                                            </a>
 
-                        <a
+                                            <a
                                                 href="https://www.youtube.com/@devanshpolymers"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label="YouTube"
-                        >
-                          <i className="fa-brands fa-youtube"></i>
-                        </a>
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="YouTube"
+                                            >
+                                                <i className="fa-brands fa-youtube"></i>
+                                            </a>
 
-                      </div>
+                                        </div>
 
-                    </div>
+                                    </div>
                                 </div>
-                                
+
                             </div>
 
                         </div>
@@ -312,9 +312,9 @@ const Footer = () => {
 
             </footer>
 
-            <FloatingContact/>
+            <FloatingContact />
 
-            <BackToTop/>
+            <BackToTop />
 
         </>
     );

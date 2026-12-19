@@ -20,8 +20,8 @@ export const products = [
       ["Application", "Injection Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -44,8 +44,8 @@ export const products = [
       ["Application", "Injection Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -68,8 +68,8 @@ export const products = [
       ["Application", "Injection Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -92,8 +92,8 @@ export const products = [
       ["Application", "Injection Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -116,8 +116,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -140,8 +140,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // Milky White ABS Granules start
@@ -165,8 +165,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -189,8 +189,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -213,8 +213,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -237,8 +237,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // Coloured ABS Granules start
@@ -263,8 +263,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -287,8 +287,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -311,8 +311,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -335,8 +335,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // Black PP Granules start
@@ -361,8 +361,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -385,8 +385,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -409,8 +409,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -433,8 +433,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -457,8 +457,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // White PP Granules start
@@ -483,8 +483,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -507,8 +507,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -531,8 +531,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // Natural PP Granules start
@@ -556,8 +556,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -580,8 +580,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -604,8 +604,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // Coloured PP Granules start
@@ -630,8 +630,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -654,8 +654,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -678,8 +678,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
   {
     id: 29,
@@ -701,8 +701,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
   {
     id: 30,
@@ -724,8 +724,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -748,8 +748,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -772,8 +772,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -796,8 +796,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // Black HIPS Granules start
@@ -822,8 +822,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -846,8 +846,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   // White HIPS Granules start
@@ -872,8 +872,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -896,8 +896,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -920,8 +920,8 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 
   {
@@ -944,7 +944,7 @@ export const products = [
       ["Application", "Plastic Moulding"],
     ],
 
-    whatsapp: "+918045813401",
-    phone: "+918045813401",
+    whatsapp: "+917065778117",
+    phone: "+917065778117",
   },
 ];

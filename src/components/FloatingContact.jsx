@@ -4,9 +4,9 @@ const FloatingContact = () => {
 
     const [showSocial, setShowSocial] = useState(false);
 
-    const phoneNumber = "+918045813401";
-    const whatsappNumber = "+918045813401";
-    const emailAddress = "info@example.com";
+    const phoneNumber = "+917065778117";
+    const whatsappNumber = "+917065778117";
+    const emailAddress = "devanshpolymers@gmail.com";
 
     const whatsappMessage = encodeURIComponent(
         "Hello Devansh Polymers, I would like to know more about your plastic granules and product pricing."
@@ -107,9 +107,8 @@ const FloatingContact = () => {
 
             <div
                 id="dp-social-links"
-                className={`dp-fc-social-links ${
-                    showSocial ? "dp-fc-social-active" : ""
-                }`}
+                className={`dp-fc-social-links ${showSocial ? "dp-fc-social-active" : ""
+                    }`}
                 hidden={!showSocial}
             >
 
