@@ -237,7 +237,6 @@ p {
   }
 }
 
-
 /* four-btn start */
 .four-btn {
   display: inline-flex;
@@ -256,7 +255,6 @@ p {
     background 0.3s,
     transform 0.3s;
   border-radius: 2px;
- 
 }
 
 .four-btn:hover {
@@ -584,158 +582,173 @@ p {
   }
 }
 
-
 /* Product Dropdown Start */
 
 .product-dropdown {
-    position: relative;
-    display: flex;
-    align-items: center;
+  position: relative;
+  display: flex;
+  align-items: center;
 }
 
 /* Dropdown Button */
 
 .dropdown-toggle-btn {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 12px 0;
-    border: none;
-    background: transparent;
-    font-family: inherit;
-    font-size: 16px;
-    font-weight: 500;
-    color: var(--dp-secondary, #102b46);
-    cursor: pointer;
-    transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 0;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--dp-secondary, #102b46);
+  cursor: pointer;
+  transition: color 0.3s ease;
 }
 
 .dropdown-toggle-btn:hover,
 .product-dropdown.open .dropdown-toggle-btn {
-    color: var(--dp-primary, #0785df);
+  color: var(--dp-primary, #0785df);
 }
 
 .dropdown-toggle-btn svg {
-    transition: transform 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .product-dropdown.open .dropdown-toggle-btn svg {
-    transform: rotate(180deg);
+  transform: rotate(180deg);
 }
 
 /* Dropdown Menu */
 
 .product-dropdown-menu {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 260px;
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    border-top: 3px solid var(--dp-primary, #0785df);
-    border-radius: 0 0 6px 6px;
-    box-shadow: 0 8px 25px rgba(16, 43, 70, 0.1);
-    list-style: none;
-    padding: 6px 0;
-    margin: 0;
-    z-index: 999;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity 0.2s ease,
-                visibility 0.2s ease;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-top: 3px solid var(--dp-primary, #0785df);
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 25px rgba(16, 43, 70, 0.1);
+  list-style: none;
+  padding: 6px 0;
+  margin: 0;
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease;
 }
 
 /* Show Dropdown */
 
 .product-dropdown.open .product-dropdown-menu {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 /* Dropdown Links */
 
 .product-dropdown-menu li {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  width: fit-content;
+}
+
+.product-dropdown-menu li::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0;
+  background: var(--secondary);
+  bottom: 0px;
+  left: 0;
+  transition: width 0.3s;
+}
+
+.product-dropdown-menu li:hover::after {
+  width: 100%;
 }
 
 .dp-nav-links .product-dropdown-menu li a {
-    display: block;
-    padding: 12px 18px;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--dp-secondary, #102b46);
-    text-decoration: none;
-    transition: all 0.2s ease;
+  display: block;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dp-secondary, #102b46);
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
 
 .dp-nav-links .product-dropdown-menu li a:hover {
-    background: #f0f7fd;
-    color: var(--dp-primary, #0785df);
-    padding-left: 23px;
+  /* background: #f0f7fd; */
+  color: var(--dp-primary, #0785df);
+  padding-left: 23px;
 }
 
 /* Remove Existing Navbar Underline */
 
 .dp-nav-links .product-dropdown-menu a::before,
 .dp-nav-links .product-dropdown-menu a::after {
-    display: none;
+  display: none;
 }
 
 /* Mobile Responsive */
 
 @media (max-width: 991px) {
+  .product-dropdown {
+    display: block;
+    width: 100%;
+  }
 
-    .product-dropdown {
-        display: block;
-        width: 100%;
-    }
+  .dropdown-toggle-btn {
+    width: 100%;
+    justify-content: space-between;
+    text-align: left;
+  }
 
-    .dropdown-toggle-btn {
-        width: 100%;
-        justify-content: space-between;
-        text-align: left;
-    }
+  .product-dropdown-menu {
+    position: static;
+    display: none;
+    width: 100%;
+    min-width: 0;
+    background: #f5f8fc;
+    border: none;
+    border-radius: 5px;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
 
-    .product-dropdown-menu {
-        position: static;
-        display: none;
-        width: 100%;
-        min-width: 0;
-        background: #f5f8fc;
-        border: none;
-        border-radius: 5px;
-        box-shadow: none;
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-    }
+  .product-dropdown.open .product-dropdown-menu {
+    display: block;
+  }
 
-    .product-dropdown.open .product-dropdown-menu {
-        display: block;
-    }
+  .dp-nav-links .product-dropdown-menu li a {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
 
-    .dp-nav-links .product-dropdown-menu li a {
-        padding: 10px 15px;
-        font-size: 14px;
-    }
-
-    .dp-nav-links.active {
-        max-height: 75vh;
-        overflow-y: auto;
-    }
+  .dp-nav-links.active {
+    max-height: 75vh;
+    overflow-y: auto;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .product-dropdown-menu,
-    .dropdown-toggle-btn,
-    .dropdown-toggle-btn svg,
-    .dp-nav-links .product-dropdown-menu li a {
-        transition: none;
-    }
+  .product-dropdown-menu,
+  .dropdown-toggle-btn,
+  .dropdown-toggle-btn svg,
+  .dp-nav-links .product-dropdown-menu li a {
+    transition: none;
+  }
 }
 
 /* Product Dropdown End */
@@ -6564,46 +6577,43 @@ p {
   }
 }
 
-
 /* Manufacturing Highlights */
 
 .manufacturing-list {
-    list-style: none;
-    padding: 0;
-    margin: 25px 0 0;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px 20px;
+  list-style: none;
+  padding: 0;
+  margin: 25px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px 20px;
 }
 
 .manufacturing-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--dp-secondary, #102b46);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dp-secondary, #102b46);
 }
 
 .manufacturing-list li i {
-    color: var(--dp-green, #10c552);
-    font-size: 16px;
-    margin-top: 3px;
-    flex-shrink: 0;
+  color: var(--dp-green, #10c552);
+  font-size: 16px;
+  margin-top: 3px;
+  flex-shrink: 0;
 }
-.manufacturing-content .inner-heading::after{
-      content: "";
-    display: block;
-    width: 35px;
-    height: 3px;
-    border-radius: 2px;
-    background: var(--dp-green, #10c552);
-    margin-top: 12px;
-
-
+.manufacturing-content .inner-heading::after {
+  content: "";
+  display: block;
+  width: 35px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--dp-green, #10c552);
+  margin-top: 12px;
 }
-.manufacturing-content{
-    height: 100%;
+.manufacturing-content {
+  height: 100%;
   padding: 35px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -6612,26 +6622,20 @@ p {
     border-color 0.3s ease,
     box-shadow 0.3s ease;
 }
- @media (max-width:767px) {
-  .manufacturing-content{
+@media (max-width: 767px) {
+  .manufacturing-content {
     padding: 18px;
   }
+}
 
-  
- }
-
- @media (max-width:575px) {
+@media (max-width: 575px) {
   .manufacturing-list {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-      gap: 8px 20px;
- }
+    gap: 8px 20px;
+  }
 }
 /* Vision Mission End */
-
-
-
-
 
 /* ======================================
    SUNPACK INDUSTRIES
@@ -6900,10 +6904,9 @@ p {
 }
 
 .product-specifications tr:hover td,
-.product-specifications tr:hover th{
+.product-specifications tr:hover th {
   background: var(--sp-bg-light, #f5f7fc);
 }
-
 
 .product-specifications .empty-spec {
   color: transparent;
@@ -7093,8 +7096,8 @@ p {
   }
 
   .product-title {
-         font-size: 22px;
-        font-weight: 500;
+    font-size: 22px;
+    font-weight: 500;
   }
 
   .product-model {
