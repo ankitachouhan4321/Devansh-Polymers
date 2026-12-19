@@ -244,7 +244,7 @@ p {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: var(--dark);
+  background: var(--primary);
   color: var(--white);
   text-decoration: none;
   padding: 15px 22px;
@@ -260,7 +260,7 @@ p {
 }
 
 .four-btn:hover {
-  background: var(--primary);
+  background: var(--secondary);
   transform: translateY(-2px);
 }
 @media (max-width: 575px) {
@@ -6899,7 +6899,8 @@ p {
   overflow-wrap: anywhere;
 }
 
-.product-specifications tr:hover td {
+.product-specifications tr:hover td,
+.product-specifications tr:hover th{
   background: var(--sp-bg-light, #f5f7fc);
 }
 

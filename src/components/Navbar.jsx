@@ -18,7 +18,7 @@ const links = [
 
 const products = [
 
-    { title: "Black PP Granules", url: "/" },
+    { title: "Black PP Granules", url: "/black-abs-granules" },
     { title: "White PP Granules", url: "/" },
     { title: "Natural PP Granules", url: "/" },
     { title: "Coloured PP Granules", url: "/" },

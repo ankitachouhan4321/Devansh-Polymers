@@ -11,7 +11,7 @@ import "aos/dist/aos.css";
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
-import PlainPackagingBox from './pages/PlainPackagingBox';
+import BlackABSGranules from './pages/BlackABSGranules';
 
 
 const App = () => {
@@ -34,7 +34,7 @@ const App = () => {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
 
-        <Route path="/plain-packaging-box" element={<PlainPackagingBox/>} />
+        <Route path="/black-abs-granules" element={<BlackABSGranules/>} />
       
       </Routes>
 

@@ -88,23 +88,12 @@ export default function ProductCard({ product }) {
                             <h3 className="specification-heading">Product Specifications</h3>
 
                             <div className="specifications-table-wrapper">
-                                <table className="product-specifications">
+                                <table className="product-specifications ">
                                     <tbody>
-                                        {specRows.map((row, rowIndex) => (
-                                            <tr key={rowIndex}>
-                                                {row.map(([label, value], index) => (
-                                                    <React.Fragment key={index}>
-                                                        <th scope="row">{label}</th>
-                                                        <td>{value}</td>
-                                                    </React.Fragment>
-                                                ))}
-
-                                                {row.length === 1 && (
-                                                    <>
-                                                        <th className="empty-spec"></th>
-                                                        <td className="empty-spec"></td>
-                                                    </>
-                                                )}
+                                        {specRows.flat().map(([label, value], index) => (
+                                            <tr key={index}>
+                                                <th scope="row">{label}</th>
+                                                <td>{value}</td>
                                             </tr>
                                         ))}
                                     </tbody>
