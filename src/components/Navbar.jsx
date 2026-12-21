@@ -12,7 +12,7 @@ const links = [
     { title: "Home", url: "/" },
     { title: "About Us", url: "/about" },
     { title: "Products", dropdown: true },
-    { title: "Industries", url: "/industries" },
+    // { title: "Industries", url: "/industries" },
     { title: "Contact Us", url: "/contact" },
 ];
 

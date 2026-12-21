@@ -10,7 +10,7 @@ const Footer = () => {
     const quickLinks = [
         { name: "Home", path: "/" },
         { name: "About Us", path: "/about" },
-        { name: "Our Products", path: "/" },
+        // { name: "Our Products", path: "/" },
         { name: "Contact Us", path: "/contact" },
     ];
 
