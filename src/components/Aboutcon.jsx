@@ -180,7 +180,7 @@ const Aboutcon = () => {
                     Read More <i className="fa-solid fa-arrow-right"></i>
                   </Link>
 
-                  <Link to="/products" className="sec-btn">
+                  <Link to="/#products-sec" className="sec-btn">
                     Explore Products <i className="fa-solid fa-arrow-right"></i>
                   </Link>
 

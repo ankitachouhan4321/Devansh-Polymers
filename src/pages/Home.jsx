@@ -524,7 +524,7 @@ const Home = () => {
 
 
             {/* product-sec start */}
-            <section className="dp-products-section">
+            <section className="dp-products-section" id="products-sec">
                 <div className="container">
 
                     {/* Section Heading */}
