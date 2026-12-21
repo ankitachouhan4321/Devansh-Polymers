@@ -469,7 +469,10 @@ const Contact = () => {
         </div>
 
       </section>
+
       <Map />
+    
+
 
     </>
   )
