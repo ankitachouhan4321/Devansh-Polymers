@@ -8,8 +8,6 @@ export const products = [
 
     images: ["/img/Black-ABS/1.png"],
 
-    description:
-      "Black ABS 500 Granules from Devansh Polymers offer good strength, durability, impact resistance, and smooth processing. Ideal for injection moulding, automotive components, electrical accessories, and industrial plastic products.",
 
     specifications: [
       ["Material", "ABS"],
@@ -32,9 +30,7 @@ export const products = [
 
     images: ["/img/Black-ABS/2.png"],
 
-    description:
-      "Black ABS 800 Granules from Devansh Polymers are black cylindrical plastic granules suitable for various industrial moulding and plastic manufacturing applications.",
-
+   
     specifications: [
       ["Material", "ABS"],
       ["Grade", "800"],
@@ -55,9 +51,6 @@ export const products = [
     name: "Black ABS 900 Granules",
 
     images: ["/img/Black-ABS/3.png"],
-
-    description:
-      "Black ABS 900 Granules from Devansh Polymers are high-quality black plastic granules suitable for injection moulding and various industrial plastic manufacturing applications.",
 
     specifications: [
       ["Material", "ABS"],
@@ -80,8 +73,6 @@ export const products = [
 
     images: ["/img/Black-ABS/4.png"],
 
-    description:
-      "Black ABS 100 Granules from Devansh Polymers are quality plastic raw materials suitable for moulding and various industrial plastic manufacturing applications.",
 
     specifications: [
       ["Material", "ABS"],
@@ -104,8 +95,6 @@ export const products = [
 
     images: ["/img/Black-ABS/5.png"],
 
-    description:
-      "Black ABS Honda Granules from Devansh Polymers are quality black plastic raw materials suitable for moulding and various industrial plastic manufacturing requirements.",
 
     specifications: [
       ["Material", "ABS"],
@@ -128,8 +117,6 @@ export const products = [
 
     images: ["/img/Black-ABS/6.png"],
 
-    description:
-      "Black ABS Helmet Granules from Devansh Polymers are black plastic raw materials designed for various moulding and industrial plastic manufacturing applications.",
 
     specifications: [
       ["Material", "ABS"],
@@ -153,9 +140,6 @@ export const products = [
 
     images: ["/img/Milky-White-ABS/1.png"],
 
-    description:
-      "White ABS Super Granules – SUPER from Devansh Polymers are milky white ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "ABS"],
       ["Grade", "SUPER"],
@@ -177,9 +161,7 @@ export const products = [
 
     images: ["/img/Milky-White-ABS/2.png"],
 
-    description:
-      "White ABS IFB Granules from Devansh Polymers are milky white ABS plastic raw materials suitable for plastic moulding and various industrial manufacturing applications.",
-
+  
     specifications: [
       ["Material", "ABS"],
       ["Grade", "IFB"],
@@ -201,9 +183,6 @@ export const products = [
 
     images: ["/img/Milky-White-ABS/3.png"],
 
-    description:
-      "White ABS Roma Granules from Devansh Polymers are milky white ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "ABS"],
       ["Grade", "Roma"],
@@ -224,9 +203,6 @@ export const products = [
     name: "Ivory ABS Granules – Half White",
 
     images: ["/img/Milky-White-ABS/4.png"],
-
-    description:
-      "Ivory ABS Granules – Half White from Devansh Polymers are ivory-coloured ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications requiring a half-white finish.",
 
     specifications: [
       ["Material", "ABS"],
@@ -251,9 +227,6 @@ export const products = [
 
     images: ["/img/Coloured-ABS/1.png"],
 
-    description:
-      "Steel Grey ABS Granules – ABS-SG from Devansh Polymers are steel grey plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "ABS"],
       ["Grade", "ABS-SG"],
@@ -274,9 +247,6 @@ export const products = [
     name: "Cherry ABS Granules – ABS-C",
 
     images: ["/img/Coloured-ABS/2.png"],
-
-    description:
-      "Cherry ABS Granules – ABS-C from Devansh Polymers are cherry-coloured ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "ABS"],
@@ -299,9 +269,6 @@ export const products = [
 
     images: ["/img/Coloured-ABS/3.png"],
 
-    description:
-      "Sea Green ABS Granules – ABS-SG from Devansh Polymers are sea green ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "ABS"],
       ["Grade", "ABS-SG"],
@@ -322,9 +289,6 @@ export const products = [
     name: "Dull Blue ABS Granules – ABS-DB",
 
     images: ["/img/Coloured-ABS/4.png"],
-
-    description:
-      "Dull Blue ABS Granules – ABS-DB from Devansh Polymers are dull blue ABS plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "ABS"],
@@ -349,9 +313,6 @@ export const products = [
 
     images: ["/img/Black-PP/1.png"],
 
-    description:
-      "Black PP Semi Granules – PP (S) from Devansh Polymers are black polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "Semi – PP (S)"],
@@ -373,8 +334,6 @@ export const products = [
 
     images: ["/img/Black-PP/2.png"],
 
-    description:
-      "Black PP Semi-Fresh Granules – PP (SN) from Devansh Polymers are black polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PP (Polypropylene)"],
@@ -397,9 +356,6 @@ export const products = [
 
     images: ["/img/Black-PP/3.png"],
 
-    description:
-      "Black PPCP Fresh Granules – PPCP (F) from Devansh Polymers are black polypropylene copolymer plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Grade", "Fresh – PPCP (F)"],
@@ -421,9 +377,6 @@ export const products = [
 
     images: ["/img/Black-PP/4.png"],
 
-    description:
-      "Black PPCP Special Granules – SPL from Devansh Polymers are black polypropylene copolymer plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Grade", "Special – SPL"],
@@ -444,9 +397,6 @@ export const products = [
     name: "Black PPCP High Gloss Granules – HG",
 
     images: ["/img/Black-PP/5.png"],
-
-    description:
-      "Black PPCP High Gloss Granules – HG from Devansh Polymers are black polypropylene copolymer plastic raw materials suitable for manufacturing moulded plastic products requiring a glossy surface finish.",
 
     specifications: [
       ["Material", "PPCP (Polypropylene Copolymer)"],
@@ -471,9 +421,6 @@ export const products = [
 
     images: ["/img/White-PP/1.png"],
 
-    description:
-      "White PP Regular Granules – MPP-R from Devansh Polymers are white polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "Regular – MPP-R"],
@@ -495,9 +442,6 @@ export const products = [
 
     images: ["/img/White-PP/2.png"],
 
-    description:
-      "White PP Super Granules – (SUP-D, SUP-L) from Devansh Polymers are white polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "Super – SUP-D, SUP-L"],
@@ -518,9 +462,6 @@ export const products = [
     name: "White PP Special Granules – MPP-SPL",
 
     images: ["/img/White-PP/3.png"],
-
-    description:
-      "White PP Special Granules – MPP-SPL from Devansh Polymers are white polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PP (Polypropylene)"],
@@ -544,9 +485,6 @@ export const products = [
 
     images: ["/img/Natural-PP/1.png"],
 
-    description:
-      "Natural PP Super Granules – NPP-SUPER from Devansh Polymers are natural polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "Super – NPP-SUPER"],
@@ -568,9 +506,6 @@ export const products = [
 
     images: ["/img/Natural-PP/2.png"],
 
-    description:
-      "Natural PP Special Granules – NPP-SPL from Devansh Polymers are natural polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "Special – NPP-SPL"],
@@ -591,9 +526,6 @@ export const products = [
     name: "Natural PP Regular Granules – NPP-OR",
 
     images: ["/img/Natural-PP/3.png"],
-
-    description:
-      "Natural PP Regular Granules – NPP-OR from Devansh Polymers are natural polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PP (Polypropylene)"],
@@ -618,9 +550,6 @@ export const products = [
 
     images: ["/img/Coloured-PP/1.png"],
 
-    description:
-      "Ivory PPCP Granules – PP-I from Devansh Polymers are ivory-coloured polypropylene copolymer plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Grade", "PP-I"],
@@ -641,9 +570,6 @@ export const products = [
     name: "Grey PPCP Granules – PP-G",
 
     images: ["/img/Coloured-PP/2.png"],
-
-    description:
-      "Grey PPCP Granules – PP-G from Devansh Polymers are grey polypropylene copolymer plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PPCP (Polypropylene Copolymer)"],
@@ -666,9 +592,6 @@ export const products = [
 
     images: ["/img/Coloured-PP/3.png"],
 
-    description:
-      "Dark Grey PPCP Granules – PP-DG from Devansh Polymers are dark grey polypropylene copolymer plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Grade", "PP-DG"],
@@ -689,9 +612,6 @@ export const products = [
 
     images: ["/img/Coloured-PP/4.png"],
 
-    description:
-      "Red PP Granules – DP-RPP from Devansh Polymers are red polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "DP-RPP"],
@@ -711,9 +631,6 @@ export const products = [
     name: "Blue PP Granules – DP-BPP",
 
     images: ["/img/Coloured-PP/5.png"],
-
-    description:
-      "Blue PP Granules – DP-BPP from Devansh Polymers are blue polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PP (Polypropylene)"],
@@ -736,8 +653,6 @@ export const products = [
 
     images: ["/img/Coloured-PP/6.png"],
 
-    description:
-      "Purple PP Granules – DP-PPP from Devansh Polymers are purple polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PP (Polypropylene)"],
@@ -760,9 +675,6 @@ export const products = [
 
     images: ["/img/Coloured-PP/7.png"],
 
-    description:
-      "Green PP Granules – DP-GPP from Devansh Polymers are green polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "PP (Polypropylene)"],
       ["Grade", "DP-GPP"],
@@ -783,9 +695,6 @@ export const products = [
     name: "Malta PP Granules – DP-MPP",
 
     images: ["/img/Coloured-PP/8.png"],
-
-    description:
-      "Malta PP Granules – DP-MPP from Devansh Polymers are malta-coloured polypropylene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "PP (Polypropylene)"],
@@ -810,9 +719,6 @@ export const products = [
 
     images: ["/img/Black-HIPS/1.png"],
 
-    description:
-      "Black HIPS Semi Granules – HIPS-K from Devansh Polymers are black high-impact polystyrene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Grade", "Semi – HIPS-K"],
@@ -833,9 +739,6 @@ export const products = [
     name: "Black HIPS Fresh Granules – HIPS-KK",
 
     images: ["/img/Black-HIPS/2.png"],
-
-    description:
-      "Black HIPS Fresh Granules – HIPS-KK from Devansh Polymers are black high-impact polystyrene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "HIPS (High Impact Polystyrene)"],
@@ -860,9 +763,6 @@ export const products = [
 
     images: ["/img/White-HIPS/1.png"],
 
-    description:
-      "White HIPS China Granules – CHINA from Devansh Polymers are white high-impact polystyrene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Grade", "CHINA"],
@@ -883,9 +783,6 @@ export const products = [
     name: "White HIPS Regular Granules – HIPS-K",
 
     images: ["/img/White-HIPS/2.png"],
-
-    description:
-      "White HIPS Regular Granules – HIPS-K from Devansh Polymers are white high-impact polystyrene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "HIPS (High Impact Polystyrene)"],
@@ -908,9 +805,6 @@ export const products = [
 
     images: ["/img/White-HIPS/3.png"],
 
-    description:
-      "White HIPS Super Granules – HIPS-SUPER from Devansh Polymers are white high-impact polystyrene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
-
     specifications: [
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Grade", "Super – HIPS-SUPER"],
@@ -931,9 +825,6 @@ export const products = [
     name: "White HIPS Special Granules – HIPS-SPL",
 
     images: ["/img/White-HIPS/4.png"],
-
-    description:
-      "White HIPS Special Granules – HIPS-SPL from Devansh Polymers are white high-impact polystyrene plastic raw materials suitable for various plastic moulding and industrial manufacturing applications.",
 
     specifications: [
       ["Material", "HIPS (High Impact Polystyrene)"],

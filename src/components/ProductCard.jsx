@@ -85,10 +85,10 @@ export default function ProductCard({ product }) {
                                 </p>
                             )}
 
-                            <h3 className="specification-heading">Product Specifications</h3>
+                            {/* <h3 className="specification-heading">Product Specifications</h3> */}
 
-                            <div className="specifications-table-wrapper">
-                                <table className="product-specifications ">
+                            <div className="specifications-table-wrapper ">
+                                <table className="product-specifications table table-striped ">
                                     <tbody>
                                         {specRows.flat().map(([label, value], index) => (
                                             <tr key={index}>
@@ -101,7 +101,6 @@ export default function ProductCard({ product }) {
                             </div>
 
 
-
                             <div className="product-action-buttons mt-3">
                                 {whatsappNumber && (
                                     <a
@@ -112,7 +111,7 @@ export default function ProductCard({ product }) {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        Enquiry Now
+                                        Get A Quote
                                         <i className="fa-solid fa-arrow-right"></i>
                                     </a>
                                 )}
