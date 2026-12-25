@@ -13,6 +13,8 @@ const BlackHIPSGranules = () => {
                 title="Black HIPS Granules"
                 heading="Black HIPS Granules"
 
+                img="/img/Black-HIPS.png"
+
                 description="Devansh Polymers is a trusted manufacturer and supplier of Black HIPS Granules, available in Semi and Fresh grades. Our granules offer consistent quality, uniform colour, impact resistance and reliable processing performance for various plastic moulding and industrial manufacturing applications."
 
             >

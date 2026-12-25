@@ -490,7 +490,7 @@ export const products = [
     categoryLabel: "White PP Granules",
     name: "White PP Super Granules – (SUP-D, SUP-L)",
 
-    images: ["/img/White-PP/2.png"],
+    images: ["/img/White-PP/2.1.png", "/img/White-PP/2.png"],
 
     specifications: [
       ["Colour", "White"],
