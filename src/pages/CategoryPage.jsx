@@ -11,6 +11,7 @@ export default function CategoryPage({
     category,
     title,
     heading,
+    img,
     description,
     description2,
     description3,
@@ -55,6 +56,7 @@ export default function CategoryPage({
                             {heading || title}
                         </h2>
 
+
                         {description && (
                             <p className="category-description text-center">
                                 {description}
@@ -72,6 +74,9 @@ export default function CategoryPage({
                                 {description3}
                             </p>
                         )}
+
+                        <img src={img} className="img-fluid" />
+
 
                     </div>
 

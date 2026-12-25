@@ -24,7 +24,7 @@ export default function ProductCard({ product }) {
 
     return (
         <>
-            <article className="product-card-section">
+            <article className="product-card-section container-lg">
                 <div className="row g-4 g-lg-5 align-items-center">
                     {/* LEFT: PRODUCT IMAGES */}
                     <div className="col-lg-5">

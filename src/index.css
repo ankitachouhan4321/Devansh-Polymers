@@ -6872,19 +6872,19 @@ p {
   padding: 8px 10px;
   text-align: left;
   vertical-align: middle;
+    width: 50%;
+
 }
 
 .product-specifications th {
   /* background: #f8ecda; */
   color: var(--sp-heading, #172343);
   font-weight: 600;
-  width: 20%;
 }
 
 .product-specifications td {
   color: var(--sp-text-muted, #626b7c);
-  width: 25%;
-  background: var(--white, #ffffff);
+    background: var(--white, #ffffff);
   overflow-wrap: anywhere;
 }
 
@@ -7044,6 +7044,11 @@ p {
 ====================================== */
 
 @media (max-width: 575.98px) {
+
+  .product-specifications td {
+  width:fit-content;
+}
+
   .category-page {
     padding: 0px 0 40px;
   }
@@ -7101,7 +7106,6 @@ p {
 
   .product-specifications {
     font-size: 12px;
-    min-width: 480px;
   }
 
   .product-specifications th,

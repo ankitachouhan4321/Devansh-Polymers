@@ -8,14 +8,16 @@ export const products = [
 
     images: ["/img/Black-ABS/1.png"],
 
-
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "500"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Colour", "Black"],
+      ["Usage/Application", "Injection Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "500"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Injection Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -30,14 +32,16 @@ export const products = [
 
     images: ["/img/Black-ABS/2.png"],
 
-   
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "800"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Colour", "Black"],
+      ["Usage/Application", "Injection Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "800"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Injection Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -53,12 +57,15 @@ export const products = [
     images: ["/img/Black-ABS/3.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "900"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Colour", "Black"],
+      ["Usage/Application", "Injection Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "900"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Injection Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -73,14 +80,16 @@ export const products = [
 
     images: ["/img/Black-ABS/4.png"],
 
-
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "100"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Colour", "Black"],
+      ["Usage/Application", "Injection Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "100"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Injection Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -95,14 +104,16 @@ export const products = [
 
     images: ["/img/Black-ABS/5.png"],
 
-
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "Honda"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "Honda"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -117,14 +128,16 @@ export const products = [
 
     images: ["/img/Black-ABS/6.png"],
 
-
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "Helmet"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "Helmet"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -141,12 +154,15 @@ export const products = [
     images: ["/img/Milky-White-ABS/1.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "SUPER"],
-      ["Color", "Milky White"],
-      ["Form", "Granules"],
+      ["Colour", "Milky White"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "Super"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -161,14 +177,16 @@ export const products = [
 
     images: ["/img/Milky-White-ABS/2.png"],
 
-  
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "IFB"],
-      ["Color", "Milky White"],
-      ["Form", "Granules"],
+      ["Colour", "Milky White"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "IFB"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -184,12 +202,15 @@ export const products = [
     images: ["/img/Milky-White-ABS/3.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "Roma"],
-      ["Color", "Milky White"],
-      ["Form", "Granules"],
+      ["Colour", "Milky White"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "Roma"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -205,12 +226,15 @@ export const products = [
     images: ["/img/Milky-White-ABS/4.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "Ivory"],
-      ["Color", "Half White"],
-      ["Form", "Granules"],
+      ["Colour", "Half White"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "Ivory"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -218,7 +242,6 @@ export const products = [
   },
 
   // Coloured ABS Granules start
-
   {
     id: 11,
     category: "coloured-abs-granules",
@@ -228,12 +251,15 @@ export const products = [
     images: ["/img/Coloured-ABS/1.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "ABS-SG"],
-      ["Color", "Steel Grey"],
-      ["Form", "Granules"],
+      ["Colour", "Steel Grey"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "ABS-SG"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -249,12 +275,15 @@ export const products = [
     images: ["/img/Coloured-ABS/2.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "ABS-C"],
-      ["Color", "Cherry"],
-      ["Form", "Granules"],
+      ["Colour", "Cherry"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "ABS-C"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -270,12 +299,15 @@ export const products = [
     images: ["/img/Coloured-ABS/3.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "ABS-SG"],
-      ["Color", "Sea Green"],
-      ["Form", "Granules"],
+      ["Colour", "Sea Green"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "ABS-SG"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -291,12 +323,15 @@ export const products = [
     images: ["/img/Coloured-ABS/4.png"],
 
     specifications: [
-      ["Material", "ABS"],
-      ["Grade", "ABS-DB"],
-      ["Color", "Dull Blue"],
-      ["Form", "Granules"],
+      ["Colour", "Dull Blue"],
+      ["Usage/Application", "Plastic Moulding"],
+      ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
+      ["Type of ABS Granules", "ABS-DB"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -304,7 +339,6 @@ export const products = [
   },
 
   // Black PP Granules start
-
   {
     id: 15,
     category: "black-pp-granules",
@@ -314,12 +348,15 @@ export const products = [
     images: ["/img/Black-PP/1.png"],
 
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Semi – PP (S)"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Semi – PP (S)"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -334,14 +371,16 @@ export const products = [
 
     images: ["/img/Black-PP/2.png"],
 
-
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Semi-Fresh – PP (SN)"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Semi-Fresh – PP (SN)"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -357,12 +396,15 @@ export const products = [
     images: ["/img/Black-PP/3.png"],
 
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PPCP (Polypropylene Copolymer)"],
-      ["Grade", "Fresh – PPCP (F)"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of PPCP Granules", "Fresh – PPCP (F)"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -378,12 +420,15 @@ export const products = [
     images: ["/img/Black-PP/4.png"],
 
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PPCP (Polypropylene Copolymer)"],
-      ["Grade", "Special – SPL"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of PPCP Granules", "Special – SPL"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -399,12 +444,15 @@ export const products = [
     images: ["/img/Black-PP/5.png"],
 
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PPCP (Polypropylene Copolymer)"],
-      ["Grade", "High Gloss – HG"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of PPCP Granules", "High Gloss – HG"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -412,7 +460,6 @@ export const products = [
   },
 
   // White PP Granules start
-
   {
     id: 20,
     category: "white-pp-granules",
@@ -422,12 +469,15 @@ export const products = [
     images: ["/img/White-PP/1.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Regular – MPP-R"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Regular – MPP-R"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -443,12 +493,15 @@ export const products = [
     images: ["/img/White-PP/2.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Super – SUP-D, SUP-L"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Super – SUP-D, SUP-L"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -464,12 +517,15 @@ export const products = [
     images: ["/img/White-PP/3.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Special – MPP-SPL"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Special – MPP-SPL"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -486,12 +542,15 @@ export const products = [
     images: ["/img/Natural-PP/1.png"],
 
     specifications: [
+      ["Colour", "Natural"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Super – NPP-SUPER"],
-      ["Color", "Natural"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Super – NPP-SUPER"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -507,12 +566,15 @@ export const products = [
     images: ["/img/Natural-PP/2.png"],
 
     specifications: [
+      ["Colour", "Natural"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Special – NPP-SPL"],
-      ["Color", "Natural"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Special – NPP-SPL"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -528,12 +590,15 @@ export const products = [
     images: ["/img/Natural-PP/3.png"],
 
     specifications: [
+      ["Colour", "Natural"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "Regular – NPP-OR"],
-      ["Color", "Natural"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "Regular – NPP-OR"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -541,7 +606,6 @@ export const products = [
   },
 
   // Coloured PP Granules start
-
   {
     id: 26,
     category: "coloured-pp-granules",
@@ -551,12 +615,15 @@ export const products = [
     images: ["/img/Coloured-PP/1.png"],
 
     specifications: [
+      ["Colour", "Ivory"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PPCP (Polypropylene Copolymer)"],
-      ["Grade", "PP-I"],
-      ["Color", "Ivory"],
-      ["Form", "Granules"],
+      ["Type of PPCP Granules", "PP-I"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -572,12 +639,15 @@ export const products = [
     images: ["/img/Coloured-PP/2.png"],
 
     specifications: [
+      ["Colour", "Grey"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PPCP (Polypropylene Copolymer)"],
-      ["Grade", "PP-G"],
-      ["Color", "Grey"],
-      ["Form", "Granules"],
+      ["Type of PPCP Granules", "PP-G"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -593,17 +663,21 @@ export const products = [
     images: ["/img/Coloured-PP/3.png"],
 
     specifications: [
+      ["Colour", "Dark Grey"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PPCP (Polypropylene Copolymer)"],
-      ["Grade", "PP-DG"],
-      ["Color", "Dark Grey"],
-      ["Form", "Granules"],
+      ["Type of PPCP Granules", "PP-DG"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
     phone: "+917065778117",
   },
+
   {
     id: 29,
     category: "coloured-pp-granules",
@@ -613,17 +687,21 @@ export const products = [
     images: ["/img/Coloured-PP/4.png"],
 
     specifications: [
+      ["Colour", "Red"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "DP-RPP"],
-      ["Color", "Red"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "DP-RPP"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
     phone: "+917065778117",
   },
+
   {
     id: 30,
     category: "coloured-pp-granules",
@@ -633,12 +711,15 @@ export const products = [
     images: ["/img/Coloured-PP/5.png"],
 
     specifications: [
+      ["Colour", "Blue"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "DP-BPP"],
-      ["Color", "Blue"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "DP-BPP"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -653,14 +734,16 @@ export const products = [
 
     images: ["/img/Coloured-PP/6.png"],
 
-
     specifications: [
+      ["Colour", "Purple"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "DP-PPP"],
-      ["Color", "Purple"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "DP-PPP"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -676,12 +759,15 @@ export const products = [
     images: ["/img/Coloured-PP/7.png"],
 
     specifications: [
+      ["Colour", "Green"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "DP-GPP"],
-      ["Color", "Green"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "DP-GPP"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -697,12 +783,15 @@ export const products = [
     images: ["/img/Coloured-PP/8.png"],
 
     specifications: [
+      ["Colour", "Malta"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "PP (Polypropylene)"],
-      ["Grade", "DP-MPP"],
-      ["Color", "Malta"],
-      ["Form", "Granules"],
+      ["Type of PP Granules", "DP-MPP"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -710,7 +799,6 @@ export const products = [
   },
 
   // Black HIPS Granules start
-
   {
     id: 34,
     category: "black-hips-granules",
@@ -720,12 +808,15 @@ export const products = [
     images: ["/img/Black-HIPS/1.png"],
 
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "HIPS (High Impact Polystyrene)"],
-      ["Grade", "Semi – HIPS-K"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of HIPS Granules", "Semi – HIPS-K"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -741,12 +832,15 @@ export const products = [
     images: ["/img/Black-HIPS/2.png"],
 
     specifications: [
+      ["Colour", "Black"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "HIPS (High Impact Polystyrene)"],
-      ["Grade", "Fresh – HIPS-KK"],
-      ["Color", "Black"],
-      ["Form", "Granules"],
+      ["Type of HIPS Granules", "Fresh – HIPS-KK"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -754,7 +848,6 @@ export const products = [
   },
 
   // White HIPS Granules start
-
   {
     id: 36,
     category: "white-hips-granules",
@@ -764,12 +857,15 @@ export const products = [
     images: ["/img/White-HIPS/1.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "HIPS (High Impact Polystyrene)"],
-      ["Grade", "CHINA"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of HIPS Granules", "CHINA"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -785,12 +881,15 @@ export const products = [
     images: ["/img/White-HIPS/2.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "HIPS (High Impact Polystyrene)"],
-      ["Grade", "Regular – HIPS-K"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of HIPS Granules", "Regular – HIPS-K"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -806,12 +905,15 @@ export const products = [
     images: ["/img/White-HIPS/3.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "HIPS (High Impact Polystyrene)"],
-      ["Grade", "Super – HIPS-SUPER"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of HIPS Granules", "Super – HIPS-SUPER"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",
@@ -827,12 +929,15 @@ export const products = [
     images: ["/img/White-HIPS/4.png"],
 
     specifications: [
+      ["Colour", "White"],
+      ["Usage/Application", "Plastic Moulding"],
       ["Material", "HIPS (High Impact Polystyrene)"],
-      ["Grade", "Special – HIPS-SPL"],
-      ["Color", "White"],
-      ["Form", "Granules"],
+      ["Type of HIPS Granules", "Special – HIPS-SPL"],
+      ["Form", "Granules (Dana)"],
       ["Shape", "Cylindrical"],
-      ["Application", "Plastic Moulding"],
+      ["Packaging Type", "Poly Bag"],
+      ["Packaging Size", "25 kg"],
+      ["Minimum Order Quantity", "1000 kg"],
     ],
 
     whatsapp: "+917065778117",

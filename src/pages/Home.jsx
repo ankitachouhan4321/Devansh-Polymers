@@ -43,16 +43,17 @@ const stripData = [
 const products = [
     {
         id: 1,
-        title: "Plastic Granules",
+        title: "Coloured ABS",
         images: [
             "/img/prod/1.png",
             "/img/prod/1.1.png",
         ],
         description:
-            "Quality PP granules for diverse plastic manufacturing and industrial applications.",
+            "High-quality coloured ABS granules for durable plastic products, injection moulding and various industrial applications.",
         link: "/products/pp-dark-blue-plastic-granules",
         linkEn: "https://wa.me/917065778117?",
     },
+
     {
         id: 2,
         title: "ABS Granules",
@@ -64,6 +65,7 @@ const products = [
             "Green ABS plastic granules suitable for various industrial manufacturing needs.",
         linkEn: "https://wa.me/917065778117?",
     },
+
     {
         id: 3,
         title: "PP Granules",
