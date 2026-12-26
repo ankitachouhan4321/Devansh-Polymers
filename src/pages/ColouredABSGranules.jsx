@@ -6,8 +6,6 @@ const ColouredABSGranules = () => {
     return (
         <>
 
-  
-       
             <CategoryPage
                 category="coloured-abs-granules"
                 title="Coloured ABS Granules"

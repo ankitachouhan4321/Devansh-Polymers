@@ -1,5 +1,6 @@
 export const products = [
   // Black ABS Granules start
+
   {
     id: 1,
     category: "black-abs-granules",
@@ -10,7 +11,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Injection Moulding"],
+      [
+        "Usage/Application",
+        "Auto Parts, Household Products, Electrical Housings & Industrial Components",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "500"],
       ["Form", "Granules (Dana)"],
@@ -34,7 +38,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Injection Moulding"],
+      [
+        "Usage/Application",
+        "Appliance Housings, Auto Interior Parts, Tool Casings & Household Products",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "800"],
       ["Form", "Granules (Dana)"],
@@ -58,7 +65,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Injection Moulding"],
+      [
+        "Usage/Application",
+        "Automotive Trim, Electronic Enclosures, Appliance Parts & Industrial Housings",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "900"],
       ["Form", "Granules (Dana)"],
@@ -82,7 +92,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Injection Moulding"],
+      [
+        "Usage/Application",
+        "Household Products, Plastic Handles, Appliance Covers & General Components",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "100"],
       ["Form", "Granules (Dana)"],
@@ -106,7 +119,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Automotive Interior Trim, Decorative Vehicle Panels, Switch Knobs & Plastic Covers",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "Honda"],
       ["Form", "Granules (Dana)"],
@@ -130,7 +146,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Household Products, Non-Protective Helmet Accessories, Plastic Covers & Appliance Housings",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "Helmet"],
       ["Form", "Granules (Dana)"],
@@ -155,7 +174,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Milky White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Home Appliance Housings, Electrical Enclosures, Household Products & Decorative Parts",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "Super"],
       ["Form", "Granules (Dana)"],
@@ -179,7 +201,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Milky White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Washing Machine Knobs, Appliance Fascias, Control Panel Covers & Household Products",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "IFB"],
       ["Form", "Granules (Dana)"],
@@ -203,7 +228,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Milky White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Switch Plate Covers, Appliance Knobs, Electrical Housings & Decorative Fittings",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "Roma"],
       ["Form", "Granules (Dana)"],
@@ -227,7 +255,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Half White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Decorative Switch Plates, Household Accessories, Appliance Trim & Plastic Handles",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "Ivory"],
       ["Form", "Granules (Dana)"],
@@ -252,7 +283,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Steel Grey"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Automotive Interior Trim, Appliance Panels, Electronic Casings & Decorative Parts",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "ABS-SG"],
       ["Form", "Granules (Dana)"],
@@ -276,7 +310,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Cherry"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Decorative Accessories, Appliance Knobs, Stationery & Household Products",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "ABS-C"],
       ["Form", "Granules (Dana)"],
@@ -300,7 +337,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Sea Green"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Household Accessories, Decorative Panels, Stationery & Appliance Covers",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "ABS-SG"],
       ["Form", "Granules (Dana)"],
@@ -324,7 +364,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Dull Blue"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Electronic Casings, Appliance Housings, Stationery & Decorative Components",
+      ],
       ["Material", "ABS (Acrylonitrile Butadiene Styrene)"],
       ["Type of ABS Granules", "ABS-DB"],
       ["Form", "Granules (Dana)"],
@@ -349,7 +392,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Buckets, Crates, Planters & General Household Products",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Semi – PP (S)"],
       ["Form", "Granules (Dana)"],
@@ -373,7 +419,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Storage Bins, Plastic Furniture, Utility Baskets & Industrial Containers",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Semi-Fresh – PP (SN)"],
       ["Form", "Granules (Dana)"],
@@ -397,7 +446,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Automotive Non-Structural Trim, Plastic Furniture, Crates & Appliance Components",
+      ],
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Type of PPCP Granules", "Fresh – PPCP (F)"],
       ["Form", "Granules (Dana)"],
@@ -421,7 +473,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Industrial Crates, Utility Pails, Furniture Parts & Appliance Components",
+      ],
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Type of PPCP Granules", "Special – SPL"],
       ["Form", "Granules (Dana)"],
@@ -445,7 +500,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Glossy Household Accessories, Furniture Trim, Appliance Covers & Decorative Parts",
+      ],
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Type of PPCP Granules", "High Gloss – HG"],
       ["Form", "Granules (Dana)"],
@@ -470,7 +528,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Household Containers, Utility Baskets, Plastic Organisers & General Plastic Products",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Regular – MPP-R"],
       ["Form", "Granules (Dana)"],
@@ -494,7 +555,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Household Products, Appliance Components, Plastic Furniture & Storage Containers",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Super – SUP-D, SUP-L"],
       ["Form", "Granules (Dana)"],
@@ -518,7 +582,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Bathroom Accessories, Household Products, Appliance Parts & Plastic Fittings",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Special – MPP-SPL"],
       ["Form", "Granules (Dana)"],
@@ -543,7 +610,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Natural"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Containers, Packaging Components, Household Products & Consumer Goods",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Super – NPP-SUPER"],
       ["Form", "Granules (Dana)"],
@@ -567,7 +637,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Natural"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Caps, Closures, Storage Boxes & Household Accessories",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Special – NPP-SPL"],
       ["Form", "Granules (Dana)"],
@@ -591,7 +664,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Natural"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Household Containers, Plastic Baskets, Utility Products & General Plastic Components",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "Regular – NPP-OR"],
       ["Form", "Granules (Dana)"],
@@ -616,7 +692,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Ivory"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Bathroom Accessories, Appliance Covers, Plastic Furniture & Household Products",
+      ],
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Type of PPCP Granules", "PP-I"],
       ["Form", "Granules (Dana)"],
@@ -640,7 +719,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Grey"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Auto Interior Parts, Household Products, Plastic Furniture & Industrial Crates",
+      ],
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Type of PPCP Granules", "PP-G"],
       ["Form", "Granules (Dana)"],
@@ -664,7 +746,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Dark Grey"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Automotive Trim, Industrial Containers, Furniture Components & Appliance Parts",
+      ],
       ["Material", "PPCP (Polypropylene Copolymer)"],
       ["Type of PPCP Granules", "PP-DG"],
       ["Form", "Granules (Dana)"],
@@ -688,7 +773,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Red"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Buckets, Storage Boxes, Household Accessories & Decorative Products",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "DP-RPP"],
       ["Form", "Granules (Dana)"],
@@ -712,7 +800,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Blue"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Crates, Utility Buckets, Storage Containers & Household Products",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "DP-BPP"],
       ["Form", "Granules (Dana)"],
@@ -736,7 +827,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Purple"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Stationery Products, Plastic Organisers, Decorative Accessories & Household Items",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "DP-PPP"],
       ["Form", "Granules (Dana)"],
@@ -760,7 +854,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Green"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plant Pots, Gardening Accessories, Plastic Baskets & Household Products",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "DP-GPP"],
       ["Form", "Granules (Dana)"],
@@ -784,7 +881,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Malta"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Furniture, Decorative Products, Utility Containers & Household Accessories",
+      ],
       ["Material", "PP (Polypropylene)"],
       ["Type of PP Granules", "DP-MPP"],
       ["Form", "Granules (Dana)"],
@@ -809,7 +909,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Housings, Stationery Products, Household Items & Appliance Covers",
+      ],
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Type of HIPS Granules", "Semi – HIPS-K"],
       ["Form", "Granules (Dana)"],
@@ -833,7 +936,10 @@ export const products = [
 
     specifications: [
       ["Colour", "Black"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "TV Cabinets, Electronic Casings, Appliance Housings & Computer Accessories",
+      ],
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Type of HIPS Granules", "Fresh – HIPS-KK"],
       ["Form", "Granules (Dana)"],
@@ -858,7 +964,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Appliance Covers, Refrigerator Components, Household Products & Stationery",
+      ],
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Type of HIPS Granules", "CHINA"],
       ["Form", "Granules (Dana)"],
@@ -882,7 +991,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Plastic Stationery, Household Accessories, Display Products & Appliance Components",
+      ],
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Type of HIPS Granules", "Regular – HIPS-K"],
       ["Form", "Granules (Dana)"],
@@ -906,7 +1018,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Refrigerator Components, Air Cooler Grills, Appliance Housings & Consumer Products",
+      ],
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Type of HIPS Granules", "Super – HIPS-SUPER"],
       ["Form", "Granules (Dana)"],
@@ -930,7 +1045,10 @@ export const products = [
 
     specifications: [
       ["Colour", "White"],
-      ["Usage/Application", "Plastic Moulding"],
+      [
+        "Usage/Application",
+        "Electronic Housings, Appliance Panels, Bathroom Accessories & Decorative Components",
+      ],
       ["Material", "HIPS (High Impact Polystyrene)"],
       ["Type of HIPS Granules", "Special – HIPS-SPL"],
       ["Form", "Granules (Dana)"],
@@ -943,4 +1061,5 @@ export const products = [
     whatsapp: "+917065778117",
     phone: "+917065778117",
   },
+  
 ];
