@@ -99,9 +99,9 @@ export default function Navbar() {
             <div className="dp-topbar">
                 <div className="dp-container dp-top-inner">
                     <div className="dp-contact-info">
-                        <a href="tel:+917065778117">
+                        <a href="tel:+918700289631">
                             <Icon name="phone" />
-                            <span> +91 70657 78117</span>
+                            <span> +91 87002 89631</span>
                         </a>
 
                         <span className="dp-top-divider" />

@@ -9,11 +9,21 @@ const CONTACT_EMAIL =
 
 const CONTACT_PHONE =
   import.meta.env.VITE_CONTACT_PHONE ||
-  "+91 70657 78117";
+  "+91 87002 89631";
 
 const CONTACT_PHONE2 =
   import.meta.env.VITE_CONTACT_PHONE2 ||
+  "+91 98180 84447";
+
+const CONTACT_PHONE3 =
+  import.meta.env.VITE_CONTACT_PHONE3 ||
   "+91 70657 78117";
+
+
+const CONTACT_PHONE4 =
+  import.meta.env.VITE_CONTACT_PHONE4 ||
+  "+91 77019 30926";
+
 
 const CONTACT_ADDRESS =
   import.meta.env.VITE_CONTACT_ADDRESS ||
@@ -184,6 +194,22 @@ const Contact = () => {
                       {CONTACT_PHONE2 && (
                         <a href={`tel:${CONTACT_PHONE2}`}>
                           {CONTACT_PHONE2}
+                        </a>
+                      )}
+
+                      {CONTACT_PHONE && CONTACT_PHONE3 && <br />}
+
+                      {CONTACT_PHONE3 && (
+                        <a href={`tel:${CONTACT_PHONE3}`}>
+                          {CONTACT_PHONE3}
+                        </a>
+                      )}
+
+                      {CONTACT_PHONE && CONTACT_PHONE4 && <br />}
+
+                      {CONTACT_PHONE4 && (
+                        <a href={`tel:${CONTACT_PHONE4}`}>
+                          {CONTACT_PHONE4}
                         </a>
                       )}
                     </p>
@@ -471,7 +497,7 @@ const Contact = () => {
       </section>
 
       <Map />
-    
+
 
 
     </>

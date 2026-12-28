@@ -176,7 +176,7 @@ const Aboutcon = () => {
 
                 <div className="dp-about-buttons">
 
-                  <Link to="/about-us" className="main-btn">
+                  <Link to="/about" className="main-btn">
                     Read More <i className="fa-solid fa-arrow-right"></i>
                   </Link>
 

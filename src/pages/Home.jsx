@@ -1,6 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import Map from '../components/Map';
+import ProductApplications from '../components/ProductApplications';
 
 import Aboutcon from '../components/Aboutcon'
 
@@ -50,8 +51,8 @@ const products = [
         ],
         description:
             "High-quality coloured ABS granules for durable plastic products, injection moulding and various industrial applications.",
-        link: "/products/pp-dark-blue-plastic-granules",
-        linkEn: "https://wa.me/917065778117?",
+        link: "/coloured-abs-granules",
+        linkEn: "https://wa.me/918700289631?",
     },
 
     {
@@ -63,7 +64,8 @@ const products = [
         ],
         description:
             "Green ABS plastic granules suitable for various industrial manufacturing needs.",
-        linkEn: "https://wa.me/917065778117?",
+        link: "/black-abs-granules",
+        linkEn: "https://wa.me/918700289631?",
     },
 
     {
@@ -75,7 +77,8 @@ const products = [
         ],
         description:
             "Natural ABS plastic granules for versatile manufacturing and plastic production.",
-        linkEn: "https://wa.me/917065778117?",
+        link: "/natural-pp-granules",
+        linkEn: "https://wa.me/918700289631?",
     },
 ];
 
@@ -618,6 +621,8 @@ const Home = () => {
                 </div>
             </section>
 
+
+            <ProductApplications/>
 
             {/* Why Choose Us Start */}
 

@@ -24,8 +24,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -51,8 +51,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -78,8 +78,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -105,8 +105,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -132,8 +132,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -159,8 +159,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // Milky White ABS Granules start
@@ -187,8 +187,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -214,8 +214,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -241,8 +241,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -268,8 +268,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // Coloured ABS Granules start
@@ -296,8 +296,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -323,8 +323,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -350,8 +350,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -377,8 +377,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // Black PP Granules start
@@ -405,8 +405,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -432,8 +432,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -459,8 +459,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -486,8 +486,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -513,8 +513,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // White PP Granules start
@@ -541,8 +541,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -568,8 +568,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -595,8 +595,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // Natural PP Granules start
@@ -623,8 +623,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -650,8 +650,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -677,8 +677,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // Coloured PP Granules start
@@ -705,8 +705,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -732,8 +732,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -759,8 +759,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -786,8 +786,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -813,8 +813,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -840,8 +840,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -867,8 +867,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -894,8 +894,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // Black HIPS Granules start
@@ -922,8 +922,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -949,8 +949,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   // White HIPS Granules start
@@ -977,8 +977,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -1004,8 +1004,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -1031,8 +1031,8 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
 
   {
@@ -1058,8 +1058,7 @@ export const products = [
       ["Minimum Order Quantity", "1000 kg"],
     ],
 
-    whatsapp: "+917065778117",
-    phone: "+917065778117",
+    whatsapp: "+918700289631",
+    phone: "+918700289631",
   },
-  
 ];

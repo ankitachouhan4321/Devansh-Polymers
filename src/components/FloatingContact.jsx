@@ -4,8 +4,8 @@ const FloatingContact = () => {
 
     const [showSocial, setShowSocial] = useState(false);
 
-    const phoneNumber = "+917065778117";
-    const whatsappNumber = "+917065778117";
+    const phoneNumber = "+918700289631";
+    const whatsappNumber = "+918700289631";
     const emailAddress = "devanshpolymers@gmail.com";
 
     const whatsappMessage = encodeURIComponent(
