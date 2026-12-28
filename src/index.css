@@ -6897,6 +6897,11 @@ p {
   color: transparent;
 }
 
+.category-page .innerheading{
+font-weight: bold;
+}
+
+
 /* ======================================
    READ MORE BUTTON
 ====================================== */

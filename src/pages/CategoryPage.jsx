@@ -16,6 +16,7 @@ export default function CategoryPage({
     description2,
     description3,
     children,
+    innerheading
 }) {
 
     const [search, setSearch] = useState("");
@@ -62,6 +63,13 @@ export default function CategoryPage({
                                 {description}
                             </p>
                         )}
+
+                        {innerheading && (
+                            <h4 className="innerheading text-center">
+                                {innerheading}
+                            </h4>
+                        )}
+
 
                         {description2 && (
                             <p className="category-description text-center">
