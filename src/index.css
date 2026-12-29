@@ -240,20 +240,22 @@ p {
 /* four-btn start */
 .four-btn {
   display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: rgba(0, 0, 0, 0.966);
-    color: var(--white);
-    text-decoration: none;
-    padding: 15px 22px;
-    font-weight: 600;
-    font-size: 13px;
-    text-transform: uppercase;
-    white-space: nowrap;
-    transition: background 0.3s, transform 0.3s;
-    border-radius: 2px;
-    letter-spacing: 1px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.966);
+  color: var(--white);
+  text-decoration: none;
+  padding: 15px 22px;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+  border-radius: 2px;
+  letter-spacing: 1px;
 }
 
 .four-btn:hover {
@@ -581,11 +583,12 @@ p {
   }
 }
 
-@media (max-width:400px) {
-      .dp-contact-info {
-        gap: 5px;
-    }
-    .dp-contact-info a, .dp-contact-info .dp-address {
+@media (max-width: 400px) {
+  .dp-contact-info {
+    gap: 5px;
+  }
+  .dp-contact-info a,
+  .dp-contact-info .dp-address {
     gap: 2px;
   }
 }
@@ -760,8 +763,6 @@ p {
 }
 
 /* Product Dropdown End */
-
-
 
 /* hero start */
 
@@ -6089,7 +6090,7 @@ p {
 
 /* Inputs and Textarea */
 
-.sp-contact-input,                                                                                                                                                                                                                       
+.sp-contact-input,
 .sp-contact-textarea {
   display: block;
   width: 100%;
@@ -6171,7 +6172,6 @@ p {
   padding: 14px 18px;
 }
 
-
 /* ==========================================
    TABLET RESPONSIVE
 ========================================== */
@@ -6215,7 +6215,6 @@ p {
   .sp-contact-form-wrapper {
     padding: 25px;
   }
-
 }
 
 @media (max-width: 575.98px) {
@@ -6263,8 +6262,6 @@ p {
     width: 100%;
     justify-content: center;
   }
-
-
 }
 
 @media (max-width: 400px) {
@@ -6872,8 +6869,7 @@ p {
   padding: 8px 10px;
   text-align: left;
   vertical-align: middle;
-    width: 50%;
-
+  width: 50%;
 }
 
 .product-specifications th {
@@ -6884,7 +6880,7 @@ p {
 
 .product-specifications td {
   color: var(--sp-text-muted, #626b7c);
-    background: var(--white, #ffffff);
+  background: var(--white, #ffffff);
   overflow-wrap: anywhere;
 }
 
@@ -6897,10 +6893,9 @@ p {
   color: transparent;
 }
 
-.category-page .innerheading{
-font-weight: bold;
+.category-page .innerheading {
+  font-weight: bold;
 }
-
 
 /* ======================================
    READ MORE BUTTON
@@ -7049,10 +7044,9 @@ font-weight: bold;
 ====================================== */
 
 @media (max-width: 575.98px) {
-
   .product-specifications td {
-  width:fit-content;
-}
+    width: fit-content;
+  }
 
   .category-page {
     padding: 0px 0 40px;
@@ -7157,3 +7151,129 @@ font-weight: bold;
 /* ======================================
    devansh PRODUCT CATEGORY PAGE END
 ====================================== */
+
+/* applications-container start */
+/* #appli {
+  background-color: var(--light);
+} */
+
+@media (max-width:575px) {
+#appli table td{
+  font-size: 14px;
+}
+#appli table td{
+  font-size: 14px;
+}
+  
+}
+/* Devansh Polymers Product Table */
+
+.product-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 15px;
+}
+
+/* Table Header */
+
+.product-table thead th {
+    background-color: #123a59;
+    color: #ffffff;
+    padding: 16px 20px;
+    font-weight: 600;
+    border: none;
+}
+
+.product-table th:first-child {
+    width: 25%;
+}
+
+/* Table Body */
+
+.product-table tbody td {
+    vertical-align: top;
+    line-height: 1.8;
+    color: #444;
+    border: 1px solid #e1e7ed;
+}
+
+.product-table tbody td:first-child {
+    font-weight: 600;
+    color: #123a59;
+}
+
+.product-table tbody tr:nth-child(odd) td {
+    background-color: #ffffff;
+}
+
+.product-table tbody tr:nth-child(even) td {
+    background-color: #f0f5f9;
+}
+
+/* Hover Effect */
+
+.product-table tbody tr td {
+    transition: background-color 0.3s ease;
+}
+
+.product-table tbody tr:hover td {
+    background-color: #e4eef6;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+  .product-table tbody td:first-child{
+    background-color: #123a59 !important;
+  }
+
+    .product-table {
+        border: none;
+        border-radius: 0;
+    }
+
+    .product-table thead {
+        display: none;
+    }
+
+    .product-table,
+    .product-table tbody,
+    .product-table tr,
+    .product-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .product-table tbody tr {
+        margin-bottom: 16px;
+        border: 1px solid #dce4ec;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 3px 10px rgba(18, 58, 89, 0.06);
+    }
+
+    .product-table tbody td:first-child {
+        background: #123a59;
+        color: #ffffff;
+        font-size: 16px;
+        /* padding: 14px 16px; */
+        font-weight: 600;
+    }
+
+    .product-table tbody td:last-child {
+        background: #ffffff;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .product-table tbody td {
+        border: none;
+    }
+
+}
+
+/* applications-container end */
